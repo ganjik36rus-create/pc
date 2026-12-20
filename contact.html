@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контакты — LSK HOME PC</title>
+<meta name="description" content="Телефон, WhatsApp, адрес в Лисках. Оставьте заявку — ответим в день обращения.">
+<meta name="theme-color" content="#0b0b0e">
+<link rel="icon" href="assets/brand/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap bar">
+    <a href="index.html" class="logo" aria-label="LSK HOME PC"><span class="mark">L</span>LSK <span>HOME</span> PC</a>
+    <nav class="nav" id="nav" aria-label="Основная навигация"><ul><li><a href="index.html">Главная</a></li><li><a href="services.html">Услуги</a></li><li><a href="works.html">Работы</a></li><li><a href="prices.html">Прайс</a></li><li><a href="about.html">О нас</a></li><li><a href="contact.html" aria-current="page">Контакты</a></li></ul></nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+79081338706"><b>+7 908 133-87-06</b></a>
+      <a class="btn btn-main btn-sm" href="contact.html#form">Заявка</a>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <p class="kicker">Контакты</p>
+  <h1>Напишите симптом. <b>Ответим в день обращения.</b></h1>
+  <p class="lead">Телефон, WhatsApp и адрес — ниже. Или оставьте заявку: приём и осмотр, диагностика, согласованная смета.</p>
+</div></section>
+<section class="section"><div class="wrap"><div class="contact-grid">
+  <div>
+    <h3 style="margin-bottom:1rem">Связаться</h3>
+    <div class="info-row"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg></div><div><b>Телефон / WhatsApp</b><a href="tel:+79081338706">+7 908 133-87-06</a></div></div>
+    <div class="info-row"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Адрес</b><span>г. Лиски, ул. Титова, 17</span></div></div>
+    <div class="info-row"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Часы работы</b><span>Пн–Сб · 10:00–19:00</span></div></div>
+    <div class="info-row"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><b>Мессенджеры</b><a href="https://wa.me/79081338706" target="_blank" rel="noopener">WhatsApp</a> · Telegram по запросу</div></div>
+    <h3 style="margin:1.6rem 0 .8rem">Что нужно для быстрой диагностики</h3>
+    <ul class="card" style="list-style:none;padding:1.2rem"><li>Модель системы или ноутбука</li><li>Симптом: когда началось и после чего</li><li>Что уже пробовали делать</li><li>Есть ли важные данные на диске</li><li>Комплектность: что входит в систему</li></ul>
+  </div>
+  <div id="form">
+    <h3 style="margin-bottom:.4rem">Заявка</h3>
+    <p class="lead" style="font-size:.95rem;margin-bottom:1.2rem">Приём и осмотр → диагностика под нагрузкой → согласованная смета → работы по вашему «да».</p>
+    <form class="form" id="leadForm" novalidate>
+      <div class="field"><label for="name">Имя</label><input id="name" name="name" required placeholder="Как вас зовут"></div>
+      <div class="field"><label for="phone">Телефон или мессенджер</label><input id="phone" name="phone" required placeholder="+7 ..."></div>
+      <div class="field"><label for="task">Что нужно</label><select id="task" name="task">
+        <option>Диагностика — не знаю причину</option><option>Чистка, термопаста</option><option>Ремонт / замена узла</option>
+        <option>Апгрейд</option><option>Сборка ПК под заказ</option><option>Восстановление данных</option></select></div>
+      <div class="field"><label for="msg">Что происходит с системой</label><textarea id="msg" name="msg" placeholder="Опишите симптом..."></textarea></div>
+      <label class="consent"><input type="checkbox" name="consent" required> Согласен на обработку персональных данных для связи по заявке.</label>
+      <button class="btn btn-main btn-block" type="submit">Отправить заявку</button>
+      <div class="success">Заявка принята. Ответим в день обращения. Мы не отправляем рекламу и не звоним без причины.</div>
+    </form>
+  </div>
+</div></div></section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a href="index.html" class="logo"><span class="mark">L</span>LSK <span>HOME</span> PC</a>
+        <p class="note" style="margin-top:.8rem">Ремонт и обслуживание компьютеров в Лисках. Диагностика, чистка, апгрейд и сборка систем под задачу. Сначала измерение — потом решения.</p>
+        <div class="slogan">TECHNOLOGY MUST WORK.</div>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="works.html">Примеры работ</a></li>
+          <li><a href="prices.html">Прайс</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="contact.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="tel:+79081338706">+7 908 133-87-06</a></li>
+          <li><a href="https://wa.me/79081338706" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><span>г. Лиски, ул. Титова, 17</span></li>
+          <li><span>Пн–Сб · 10:00–19:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom"><span>© 2026 LSK HOME PC</span><span>Ремонт и обслуживание ПК · Лиски</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
