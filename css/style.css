@@ -106,13 +106,15 @@ p{margin:0 0 1rem}
 @media(prefers-reduced-motion:reduce){.bg-glow{animation:none}}
 
 /* ---------- Header ---------- */
-.header{position:sticky;top:0;z-index:60;background:rgba(11,11,14,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--color-line)}
+:root{--header-h:72px}
+.header{position:sticky;top:0;z-index:60;padding-top:env(safe-area-inset-top);background:rgba(11,11,14,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--color-line)}
+@supports(padding-top:env(safe-area-inset-top)){@media(max-width:760px){.header{padding-top:max(env(safe-area-inset-top),10px)}}}
 .header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent 5%,rgba(255,153,50,.4) 50%,transparent 95%);pointer-events:none}
-.header .bar{display:flex;align-items:center;gap:1.2rem;min-height:68px;flex-wrap:nowrap;overflow:visible}
+.header .bar{display:flex;align-items:center;gap:1.2rem;min-height:var(--header-h);flex-wrap:nowrap;overflow:visible}
 
 /* Логотип: чип-марка + wordmark */
 .logo{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--font-display);font-weight:800;font-size:1.05rem;letter-spacing:.02em;text-decoration:none;flex:0 0 auto}
-.logo .mark-svg{width:32px;height:32px;flex:0 0 auto;filter:drop-shadow(0 0 6px rgba(255,153,50,.45));transition:transform .25s ease,filter .25s ease}
+.logo .mark-svg{width:36px;height:36px;flex:0 0 auto;filter:drop-shadow(0 0 6px rgba(255,153,50,.45));transition:transform .25s ease,filter .25s ease}
 .logo:hover .mark-svg{transform:rotate(-8deg) scale(1.08);filter:drop-shadow(0 0 12px rgba(255,153,50,.7))}
 .logo-word{display:inline-flex;align-items:center;gap:.4rem;line-height:1;white-space:nowrap}
 .logo-word .w-home{background:linear-gradient(92deg,var(--color-heat-1),var(--color-heat-2) 55%,var(--color-heat-3));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -132,10 +134,21 @@ p{margin:0 0 1rem}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;overflow:hidden;padding-block:clamp(3rem,7vw,6.5rem)}
-.hero::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(60% 50% at 78% 12%,rgba(255,153,50,.16),transparent 60%),
-  radial-gradient(40% 40% at 10% 90%,rgba(229,76,45,.12),transparent 60%);
+/* Графитовый фон героя: мягкие слои без резких границ */
+.hero::before{content:"";position:absolute;inset:-1px 0;background:
+  /* тёплые акценты — rộngкие плавные falloff, чтобы не было видно края круга */
+  radial-gradient(75% 65% at 82% 8%,rgba(255,153,50,.15),transparent 72%),
+  radial-gradient(55% 60% at 4% 96%,rgba(229,76,45,.11),transparent 68%),
+  /* графитовая подложка: холодный серый сверху, плавно тает к низу в цвет фона */
+  linear-gradient(180deg,rgba(38,41,48,.55) 0%,rgba(28,30,36,.42) 38%,rgba(18,19,24,.25) 68%,transparent 100%),
+  /* лёгкий диагональный отблеск "шлифованного металла" — очень приглушённый */
+  repeating-linear-gradient(115deg,rgba(255,255,255,.022) 0 2px,transparent 2px 7px);
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.4) 80%,transparent 96%);
+          mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.4) 80%,transparent 96%);
   pointer-events:none}
+/* нижний софтовый переход в секцию — убирает любую «ступеньку» */
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:120px;
+  background:linear-gradient(180deg,transparent,var(--color-bg));pointer-events:none}
 .hero .wrap{position:relative}
 .hero h1{max-width:16ch;margin-bottom:1.2rem}
 .hero h1 b{color:var(--color-accent)}
@@ -278,6 +291,27 @@ p{margin:0 0 1rem}
 .review .who{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem}
 .review .who b{font-size:.9rem}
 
+/* ---------- Блок отзывов: панель рейтинга Авито ---------- */
+.rating-panel{
+  display:flex;flex-direction:column;justify-content:center;gap:.4rem;
+  background:linear-gradient(160deg,rgba(255,153,50,.09),var(--color-surface) 45%);
+  border:1px solid var(--color-line);border-radius:var(--radius);
+  padding:1.8rem 1.6rem;text-align:center;
+}
+.rating-panel .big{font-size:clamp(3rem,6vw,4.2rem);font-weight:800;line-height:1;
+  background:linear-gradient(92deg,var(--color-heat-1),var(--color-heat-2) 55%,var(--color-heat-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.rating-panel .stars{color:var(--color-heat-1);letter-spacing:.18em;font-size:1.05rem;margin-top:.3rem}
+.rating-panel .count{font-family:var(--font-mono);font-size:.82rem;color:var(--color-muted);margin-top:.4rem}
+.rating-panel a{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;margin-top:.9rem;
+  font-weight:700;font-size:.88rem;color:#0b0b0e;text-decoration:none;
+  background:var(--color-accent);border-radius:var(--radius-pill);padding:.6rem 1.1rem;transition:.2s}
+.rating-panel a:hover{background:var(--color-accent-hover);transform:translateY(-2px)}
+.review .date{font-family:var(--font-mono);font-size:.72rem;color:var(--color-muted)}
+.reviews-layout{display:grid;grid-template-columns:300px 1fr;gap:1.4rem;align-items:start}
+.reviews-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+
 /* ---------- Footer ---------- */
 .footer{border-top:1px solid var(--color-line);margin-top:clamp(3rem,6vw,5rem);padding-block:2.4rem 2rem}
 .footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
@@ -301,7 +335,18 @@ p{margin:0 0 1rem}
   .footer .cols{grid-template-columns:1fr 1fr}
 }
 @media(max-width:760px){
-  .nav{position:fixed;inset:68px 0 auto 0;background:var(--color-bg);border-bottom:1px solid var(--color-line);transform:translateY(-120%);transition:.3s;padding:1rem}
+  .reviews-layout{grid-template-columns:1fr}
+  .reviews-cards{grid-template-columns:1fr}
+  .rating-panel{padding:1.4rem 1.2rem}
+  /* Мобильная шапка: больше, ниже — «Заявка» не срезается */
+  .header{--header-h:96px;padding-top:max(env(safe-area-inset-top),24px)}
+  .header .bar{min-height:var(--header-h);align-items:center;padding-block:.4rem}
+  .logo .mark-svg{width:44px;height:44px}
+  .logo-word{font-size:1.28rem;gap:.45rem}
+  .nav-cta{gap:.7rem}
+  .nav-cta .btn-sm{padding:.95rem 1.35rem;font-size:.95rem;min-height:50px;border-width:2.5px;line-height:1.2}
+  .burger span{width:26px;height:2.4px;margin:6px 0}
+  .nav{position:fixed;top:calc(var(--header-h) + max(env(safe-area-inset-top),24px));left:0;right:0;background:var(--color-bg);border-bottom:1px solid var(--color-line);transform:translateY(-130%);transition:.3s;padding:1rem 1.2rem}
   .nav.open{transform:none}
   .nav ul{flex-direction:column;gap:1rem}
   .nav a[aria-current]::after{display:none}
@@ -313,10 +358,12 @@ p{margin:0 0 1rem}
 }
 /* Узкие телефоны: хедер не должен обрезать кнопку «Заявка» */
 @media(max-width:560px){
-  .header .bar{min-height:60px;gap:.5rem;padding-inline:1rem}
-  .logo .mark-svg{width:26px;height:26px}
-  .logo-word{font-size:.9rem;gap:.3rem}
-  .nav-cta{gap:.4rem}
-  .nav-cta .btn-sm{padding:.5rem .75rem;font-size:.78rem;min-height:40px}
-  .burger{padding:.35rem;margin-right:-.35rem}
+  /* Самая узкая зона — шапка ещё выше, чтобы ничего не обрезалось */
+  .header{--header-h:104px;padding-top:max(env(safe-area-inset-top),28px)}
+  .header .bar{gap:.5rem;padding-inline:1rem}
+  .logo .mark-svg{width:46px;height:46px}
+  .logo-word{font-size:1.3rem;gap:.4rem}
+  .nav-cta{gap:.55rem}
+  .nav-cta .btn-sm{padding:1rem 1.5rem;font-size:1rem;min-height:54px;border-width:2.5px;line-height:1.2}
+  .burger{padding:.5rem;margin-right:-.3rem}
 }
