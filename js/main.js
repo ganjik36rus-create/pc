@@ -6,12 +6,18 @@
   var burger=document.getElementById('burger');
   var nav=document.getElementById('nav');
   if(burger&&nav){
+    function closeNav(){
+      nav.classList.remove('open');burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
     burger.addEventListener('click',function(){
       var open=nav.classList.toggle('open');
+      burger.classList.toggle('open',open);
       burger.setAttribute('aria-expanded',open?'true':'false');
     });
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open'))closeNav();});
     nav.querySelectorAll('a').forEach(function(a){
-      a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');});
+      a.addEventListener('click',closeNav);
     });
   }
 
