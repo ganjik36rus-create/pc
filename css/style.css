@@ -89,18 +89,42 @@ p{margin:0 0 1rem}
 .btn .arr{transition:transform .22s}
 .btn:hover .arr{transform:translateX(4px)}
 
+/* ---------- Ambient background (fixed, под контентом) ---------- */
+.bg-fx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bg-fx::before{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+  background-size:46px 46px;
+  -webkit-mask-image:radial-gradient(ellipse 90% 55% at 50% 0%,#000 15%,transparent 72%);
+          mask-image:radial-gradient(ellipse 90% 55% at 50% 0%,#000 15%,transparent 72%)}
+.bg-fx::after{content:"";position:absolute;inset:-20%;
+  background:
+    radial-gradient(640px 480px at 85% -5%,rgba(255,153,50,.16),transparent 62%),
+    radial-gradient(560px 420px at -8% 28%,rgba(229,76,45,.10),transparent 60%),
+    radial-gradient(900px 620px at 55% 108%,rgba(255,153,50,.09),transparent 62%)}
+.bg-glow{position:absolute;top:-24%;right:-12%;width:58vmax;height:58vmax;border-radius:50%;background:radial-gradient(circle,rgba(255,153,50,.09),transparent 65%);filter:blur(30px);animation:bg-drift 28s ease-in-out infinite alternate}
+@keyframes bg-drift{from{transform:translate(-6%,0) scale(1)}to{transform:translate(7%,9%) scale(1.18)}}
+@media(prefers-reduced-motion:reduce){.bg-glow{animation:none}}
+
 /* ---------- Header ---------- */
 .header{position:sticky;top:0;z-index:60;background:rgba(11,11,14,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--color-line)}
-.header .bar{display:flex;align-items:center;gap:1.2rem;min-height:68px}
-.logo{display:flex;align-items:center;gap:.55rem;font-family:var(--font-display);font-weight:800;font-size:1.05rem;letter-spacing:.02em}
-.logo .mark{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--color-heat-1),var(--color-heat-3));color:#0b0b0e;font-weight:900}
-.logo span{color:var(--color-accent)}
+.header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent 5%,rgba(255,153,50,.4) 50%,transparent 95%);pointer-events:none}
+.header .bar{display:flex;align-items:center;gap:1.2rem;min-height:68px;flex-wrap:nowrap;overflow:visible}
+
+/* Логотип: чип-марка + wordmark */
+.logo{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--font-display);font-weight:800;font-size:1.05rem;letter-spacing:.02em;text-decoration:none;flex:0 0 auto}
+.logo .mark-svg{width:32px;height:32px;flex:0 0 auto;filter:drop-shadow(0 0 6px rgba(255,153,50,.45));transition:transform .25s ease,filter .25s ease}
+.logo:hover .mark-svg{transform:rotate(-8deg) scale(1.08);filter:drop-shadow(0 0 12px rgba(255,153,50,.7))}
+.logo-word{display:inline-flex;align-items:center;gap:.4rem;line-height:1;white-space:nowrap}
+.logo-word .w-home{background:linear-gradient(92deg,var(--color-heat-1),var(--color-heat-2) 55%,var(--color-heat-3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo-word .w-pc{color:transparent;-webkit-text-stroke:1.1px var(--color-accent);text-shadow:0 0 14px rgba(255,153,50,.35)}
+
 .nav{margin-left:auto}
 .nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
 .nav a{font-size:.92rem;color:var(--color-muted);transition:.2s;position:relative}
 .nav a:hover,.nav a[aria-current]{color:var(--color-ink)}
 .nav a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:-24px;height:2px;background:var(--color-accent)}
-.nav-cta{display:flex;align-items:center;gap:.8rem}
+.nav-cta{display:flex;align-items:center;gap:.8rem;flex:0 0 auto}
+.btn,.burger{flex:0 0 auto}
 .nav-phone{font-family:var(--font-mono);font-size:.9rem;color:var(--color-ink);white-space:nowrap}
 .nav-phone b{color:var(--color-accent)}
 .burger{display:none;background:none;border:0;cursor:pointer;padding:.5rem}
@@ -233,6 +257,9 @@ p{margin:0 0 1rem}
 .consent input{width:16px;height:16px;margin-top:.2rem;accent-color:var(--color-accent)}
 .form .success{display:none;background:rgba(62,207,142,.1);border:1px solid rgba(62,207,142,.3);border-radius:var(--radius-sm);padding:1rem;color:var(--color-ok);font-size:.9rem}
 .form.sent .success{display:block}
+.form.failed .success{display:block;background:rgba(255,122,92,.1);border-color:rgba(255,122,92,.3);color:#ffb3a0}
+.form.failed .success a{color:inherit;text-decoration:underline}
+.hp{display:none!important}
 
 /* ---------- Contact ---------- */
 .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:var(--gap);align-items:start}
@@ -283,4 +310,13 @@ p{margin:0 0 1rem}
   .duo,.grid-2,.grid-3{grid-template-columns:1fr}
   .checklist{grid-template-columns:1fr}
   .footer .cols{grid-template-columns:1fr}
+}
+/* Узкие телефоны: хедер не должен обрезать кнопку «Заявка» */
+@media(max-width:560px){
+  .header .bar{min-height:60px;gap:.5rem;padding-inline:1rem}
+  .logo .mark-svg{width:26px;height:26px}
+  .logo-word{font-size:.9rem;gap:.3rem}
+  .nav-cta{gap:.4rem}
+  .nav-cta .btn-sm{padding:.5rem .75rem;font-size:.78rem;min-height:40px}
+  .burger{padding:.35rem;margin-right:-.35rem}
 }

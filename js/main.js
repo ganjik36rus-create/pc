@@ -74,22 +74,41 @@
     });
   }
 
-  /* ---- Form ---- */
+  /* ---- Форма → Telegram через Cloudflare Worker ---- */
+  var LEAD_API='https://lsk-home-pc-leads.ganjik36rus.workers.dev/api/lead'; // Production worker (деплой 22.12.2026)
   var form=document.getElementById('leadForm');
   if(form){
     form.addEventListener('submit',function(e){
       e.preventDefault();
       var name=form.querySelector('[name=name]'), phone=form.querySelector('[name=phone]');
+      var taskSel=form.querySelector('[name=task]'), msgEl=form.querySelector('[name=msg]');
+      var consent=form.querySelector('[name=consent]');
+      var btn=form.querySelector('button[type=submit]');
       var ok=true;
       if(!name.value.trim()){name.style.borderColor='var(--color-danger)';ok=false;}else{name.style.borderColor='';}
       if(!phone.value.trim()){phone.style.borderColor='var(--color-danger)';ok=false;}else{phone.style.borderColor='';}
-      var consent=form.querySelector('[name=consent]');
       if(!consent.checked){ok=false;consent.parentElement.style.color='var(--color-danger)';}else{consent.parentElement.style.color='';}
       if(!ok)return;
-      form.classList.add('sent');
-      var btn=form.querySelector('button[type=submit]');
-      btn.textContent='Заявка отправлена ✓';
-      btn.style.background='var(--color-ok)';
+      form.classList.remove('sent','failed');
+      var s=form.querySelector('.success'), oldSuccess=s?s.innerHTML:'';
+      btn.disabled=true; var oldText=btn.textContent; btn.textContent='Отправка...';
+      fetch(LEAD_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+        name:name.value.trim(), phone:phone.value.trim(),
+        task:taskSel?taskSel.value:'', msg:msgEl?msgEl.value.trim():'',
+        website:(form.querySelector('[name=website]')||{value:''}).value,
+        page:location.pathname
+      })})
+      .then(function(r){return r.json().catch(function(){return {ok:false,error:'Ошибка сервера ('+r.status+')'};});})
+      .then(function(j){
+        btn.disabled=false;btn.textContent=oldText;
+        if(j&&j.ok){ form.classList.add('sent'); return; }
+        fail(j&&j.error?j.error:'попробуйте ещё раз');
+      })
+      .catch(function(){ fail('нет связи с сервером'); });
+      function fail(reason){
+        form.classList.remove('sent');form.classList.add('failed');
+        if(s) s.innerHTML='Заявка не ушла ('+reason+').<br>Позвоните: <a href="tel:+79081338706">+7 908 133-87-06</a> или напишите в <a href="https://wa.me/79081338706" target="_blank" rel="noopener">WhatsApp</a>';
+      }
     });
   }
 })();
