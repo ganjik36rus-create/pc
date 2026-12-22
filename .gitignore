@@ -1,1 +1,11 @@
 *.log
+
+preview/
+_cmp/
+final_*
+shot_*
+comparison_*
+server.log
+assets/works/
+*.zip
+thumbs/

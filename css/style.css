@@ -340,7 +340,7 @@ p{margin:0 0 1rem}
     linear-gradient(180deg,rgba(9,10,14,.6) 0%,rgba(9,10,14,.88) 60%),
     url("../assets/brand/cta-band.jpg") center 25%/cover no-repeat}
 .footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
-.footer h4{font-size:.8rem;font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.1em;color:var(--color-muted);margin-bottom:.9rem}
+.footer h3{font-size:.8rem;font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.1em;color:var(--color-muted);margin-bottom:.9rem}
 .footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem}
 .footer a:hover{color:var(--color-accent)}
 .footer .slogan{font-family:var(--font-display);font-size:1.1rem;color:var(--color-accent);margin-top:1rem}
@@ -452,3 +452,8 @@ p{margin:0 0 1rem}
   .nav,.nav li,.burger span,.btn,.filter,.card,.entry,.step,.check{transition-duration:.01ms!important;transition-delay:0s!important}
 }
 }
+
+
+/* ---------- A11y + локальный шрифт (аудит 22.12.2026) ---------- */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@font-face{font-family:"JetBrains Mono";src:url("../fonts/jetbrains-mono-rub.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lskhomepc.ru/sitemap.xml
+Sitemap: https://ganjik36rus-create.github.io/pc/sitemap.xml
