@@ -53,7 +53,7 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- Typography ---------- */
 h1,h2,h3,h4{font-family:var(--font-display);font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0 0 .5rem}
-h1{font-size:clamp(2.4rem,6.2vw,4.6rem)}
+h1{font-size:clamp(1.95rem,6.2vw,4.6rem);hyphens:auto}
 h2{font-size:clamp(1.7rem,4vw,2.7rem)}
 h3{font-size:clamp(1.15rem,2.2vw,1.4rem);font-weight:700}
 p{margin:0 0 1rem}
@@ -128,14 +128,22 @@ p{margin:0 0 1rem}
 .nav-cta{display:flex;align-items:center;gap:.8rem;flex:0 0 auto}
 .btn,.burger{flex:0 0 auto}
 .nav-phone{font-family:var(--font-mono);font-size:.9rem;color:var(--color-ink);white-space:nowrap}
+/* 761–980px: телефон в шапке не влезает рядом с меню — прячем, номер виден на больших экранах и в футере */
+@media(min-width:761px) and (max-width:980px){.nav-cta .nav-phone{display:none}}
 .nav-phone b{color:var(--color-accent)}
 .burger{display:none;background:none;border:0;cursor:pointer;padding:.5rem}
 .burger span{display:block;width:22px;height:2px;background:var(--color-ink);margin:5px 0;transition:.25s}
 
 /* ---------- Hero ---------- */
-.hero{position:relative;overflow:hidden;padding-block:clamp(3rem,7vw,6.5rem)}
-/* Графитовый фон героя: мягкие слои без резких границ */
+.hero{position:relative;overflow:hidden;padding-block:clamp(3rem,7vw,6.5rem);
+  background-color:#0b0b0e;
+  /* Фото-фон студии LSK: башня справа, текст слева на тёмном скриме */
+  background-image:url("../assets/brand/hero-desktop.jpg");
+  background-size:cover;background-position:right center;background-repeat:no-repeat}
+/* Тонкая полосатая фактура поверх фото — приглушённая */
 .hero::before{content:"";position:absolute;inset:-1px 0;background:
+  /* скрим: читаемость текста слева на светящейся башне */
+  linear-gradient(90deg,rgba(6,6,8,.9) 0%,rgba(6,6,8,.72) 42%,rgba(6,6,8,.25) 68%,transparent 88%),
   /* тёплые акценты — rộngкие плавные falloff, чтобы не было видно края круга */
   radial-gradient(75% 65% at 82% 8%,rgba(255,153,50,.15),transparent 72%),
   radial-gradient(55% 60% at 4% 96%,rgba(229,76,45,.11),transparent 68%),
@@ -146,6 +154,16 @@ p{margin:0 0 1rem}
   -webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.4) 80%,transparent 96%);
           mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.4) 80%,transparent 96%);
   pointer-events:none}
+/* Планшет/мобильный: портретный кроп башни по центру + вертикальный скрим */
+@media(max-width:760px){
+  .hero{background-image:url("../assets/brand/hero-mobile.jpg");background-position:center 30%}
+  .hero::before{background:
+    linear-gradient(180deg,rgba(6,6,8,.92) 0%,rgba(6,6,8,.75) 45%,rgba(6,6,8,.55) 75%,rgba(6,6,8,.85) 100%),
+    radial-gradient(75% 55% at 82% 8%,rgba(255,153,50,.13),transparent 72%),
+    repeating-linear-gradient(115deg,rgba(255,255,255,.02) 0 2px,transparent 2px 7px)}}
+/*Very narrow: лёгкий вариант файла для экономии трафика (LCP/4G)*/
+@media(max-width:560px){
+  .hero{background-image:url("../assets/brand/hero-mobile-small.jpg")}}
 /* нижний софтовый переход в секцию — убирает любую «ступеньку» */
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:120px;
   background:linear-gradient(180deg,transparent,var(--color-bg));pointer-events:none}
@@ -173,6 +191,7 @@ p{margin:0 0 1rem}
 
 /* ---------- Cards / grids ---------- */
 .grid{display:grid;gap:var(--gap)}
+.grid>*{min-width:0}
 .grid-2{grid-template-columns:repeat(2,1fr)}
 .grid-3{grid-template-columns:repeat(3,1fr)}
 .grid-4{grid-template-columns:repeat(4,1fr)}
@@ -207,9 +226,9 @@ p{margin:0 0 1rem}
 /* ---------- Price list ---------- */
 .price-group{margin-bottom:2.2rem}
 .price-group h3{font-size:1.1rem;color:var(--color-accent);margin-bottom:.9rem;display:flex;align-items:center;gap:.6rem}
-.price-row{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.8rem 0;border-bottom:1px solid var(--color-line)}
+.price-row{display:flex;justify-content:space-between;gap:.3rem 1rem;align-items:center;padding:.8rem 0;border-bottom:1px solid var(--color-line);flex-wrap:wrap}
 .price-row:last-child{border-bottom:0}
-.price-row .name{font-size:.95rem}
+.price-row .name{font-size:.95rem;min-width:0}
 .price-row .val{font-family:var(--font-mono);font-size:.95rem;color:var(--color-ink);white-space:nowrap}
 .price-row .val small{color:var(--color-muted)}
 .compare{width:100%;border-collapse:collapse;font-size:.9rem}
@@ -224,7 +243,7 @@ p{margin:0 0 1rem}
 .filter{font-family:var(--font-mono);font-size:.82rem;padding:.55rem 1.1rem;border-radius:var(--radius-pill);border:1px solid var(--color-line);background:transparent;color:var(--color-muted);cursor:pointer;transition:.2s}
 .filter:hover{color:var(--color-ink);border-color:var(--color-line-2)}
 .filter.on{background:var(--color-accent);color:#0b0b0e;border-color:var(--color-accent);font-weight:700}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--gap)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:var(--gap)}
 .shot{position:relative;aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;cursor:pointer;border:1px solid var(--color-line);background:var(--color-surface)}
 .shot img{width:100%;height:100%;object-fit:cover;transition:.4s}
 .shot:hover img{transform:scale(1.06)}
@@ -331,6 +350,8 @@ p{margin:0 0 1rem}
   .steps{grid-template-columns:repeat(2,1fr)}
   .steps .step:nth-child(2n)::after{display:none}
   .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .reviews-layout{grid-template-columns:1fr}
+  .reviews-cards{grid-template-columns:repeat(2,1fr)}
   .contact-grid{grid-template-columns:1fr}
   .footer .cols{grid-template-columns:1fr 1fr}
 }
@@ -359,14 +380,32 @@ p{margin:0 0 1rem}
   .footer .cols{grid-template-columns:1fr}
 }
 /* Узкие телефоны: хедер не должен обрезать кнопку «Заявка» */
+@media(max-width:640px){
+  /* Узкие телефоны: все колоночные сетки складываются в одну — без горизонтального скролла */
+  .steps{grid-template-columns:1fr}
+  .step::after{display:none}
+  .grid-4{grid-template-columns:1fr}
+}
 @media(max-width:560px){
-  /* Самая узкая зона — шапка ещё выше, чтобы ничего не обрезалось */
-  .header{--header-h:116px;padding-top:max(env(safe-area-inset-top),44px)}
-  .header .bar{gap:.5rem;padding-inline:1rem}
-  .logo .mark-svg{width:48px;height:48px}
-  .logo-word{font-size:1.3rem;gap:.45rem}
-  .nav-cta{gap:.55rem}
-  .nav-cta .btn-sm{padding:1.1rem 1.7rem;font-size:1rem;min-height:60px;border-width:2.5px;line-height:1.2}
-  .hero{padding-block-start:3.2rem}
-  .burger{padding:.5rem;margin-right:-.3rem}
+  /* Самая узкая зона — fluid-размеры, чтобы шапка гарантированно умещалась */
+  .header{--header-h:112px;padding-top:max(env(safe-area-inset-top),36px)}
+  .header .bar{gap:.4rem;padding-inline:.85rem}
+  .logo{gap:.45rem;min-width:0}
+  .logo .mark-svg{width:clamp(38px,10.5vw,46px);height:auto}
+  .logo-word{font-size:clamp(.85rem,4.2vw,1.28rem);gap:.3rem;letter-spacing:.01em;min-width:0}
+  .nav-cta{gap:.5rem;min-width:0}
+  .nav-cta .btn-sm{padding:clamp(.95rem,2.6vw,1.1rem) clamp(1.15rem,4.4vw,1.7rem);font-size:clamp(.88rem,3.6vw,1rem);min-height:58px;border-width:2.5px;line-height:1.2}
+  .hero{padding-block-start:3rem}
+  .burger{padding:.45rem;margin-right:-.3rem}
+}
+@media(max-width:430px){
+  /* Кнопки с длинным текстом переносятся на новую строку вместо выступа за край */
+  .actions .btn,.hero-actions .btn{white-space:normal;line-height:1.25;text-align:center;padding:.95rem 1.2rem}
+  .cta .actions .btn{flex:1 1 auto;min-width:0}
+}
+@media(max-width:360px){
+  /* Самый узкий сегмент: чуть плотнее отступы шапки — всё гарантированно cabe */
+  .header .bar{gap:.3rem;padding-inline:.7rem}
+  .nav-cta{gap:.45rem}
+  .burger{padding:.4rem}
 }
