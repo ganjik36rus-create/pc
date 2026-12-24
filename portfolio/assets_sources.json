@@ -1,0 +1,212 @@
+{
+ "mokka-house/assets/img/hero-main.jpg": {
+  "query": "coffee shop interior warm cozy wood",
+  "photographer": "Petr Sevcovic",
+  "source": "https://unsplash.com/photos/people-inside-cafe-qE1jxYXiwOA"
+ },
+ "mokka-house/assets/img/story-barista.jpg": {
+  "query": "barista pouring latte art espresso machine",
+  "photographer": "Caramel",
+  "source": "https://unsplash.com/photos/a-hand-holding-a-cup-of-coffee-OFdqt1ECako"
+ },
+ "mokka-house/assets/img/story-beans.jpg": {
+  "query": "roasted coffee beans macro dark",
+  "photographer": "Bozhin Karaivanov",
+  "source": "https://unsplash.com/photos/a-close-up-view-of-roasted-coffee-beans-xDl0of-N32o"
+ },
+ "mokka-house/assets/img/pop-cappuccino.jpg": {
+  "query": "cappuccino latte art cup saucer",
+  "photographer": "Pablo Merchán Montes",
+  "source": "https://unsplash.com/photos/green-cup-on-saucer-_Tw4vCs9C-8"
+ },
+ "mokka-house/assets/img/pop-espresso.jpg": {
+  "query": "espresso shot glass dark table",
+  "photographer": "Inc inductgroup",
+  "source": "https://unsplash.com/photos/empty-coffee-cup-on-textured-saucer-rD4-9n5zjj4"
+ },
+ "mokka-house/assets/img/pop-croissant.jpg": {
+  "query": "croissant bakery closeup",
+  "photographer": "Kavita Joshi Rai",
+  "source": "https://unsplash.com/photos/croissant-on-top-of-stainless-steel-tray-lE5O9DktAQY"
+ },
+ "mokka-house/assets/img/pop-cheesecake.jpg": {
+  "query": "cheesecake slice dessert plate",
+  "photographer": "A Studios",
+  "source": "https://unsplash.com/photos/a-slice-of-cheesecake-with-blueberries-on-a-plate-lKF0Urvp4RY"
+ },
+ "mokka-house/assets/img/pop-toast.jpg": {
+  "query": "avocado toast breakfast plate",
+  "photographer": "Chris Ralston",
+  "source": "https://unsplash.com/photos/vegetable-salad-served-on-plate-09HGdZzkP-Q"
+ },
+ "mokka-house/assets/img/pop-tiramisu.jpg": {
+  "query": "tiramisu dessert glass",
+  "photographer": "Laura Peruchi",
+  "source": "https://unsplash.com/photos/a-dessert-dish-with-a-strawberries-on-top-of-it-_SrCiKojoyM"
+ },
+ "mokka-house/assets/img/pop-cinnamon.jpg": {
+  "query": "cinnamon rolls baking tray",
+  "photographer": "Oscar Nord",
+  "source": "https://unsplash.com/photos/brown-bread-on-white-paper-zOliwDYxxDg"
+ },
+ "mokka-house/assets/img/pop-icedlatte.jpg": {
+  "query": "iced latte glass summer drink",
+  "photographer": "Caramel",
+  "source": "https://unsplash.com/photos/a-glass-filled-with-liquid-sitting-on-top-of-a-wooden-table-ZwnAW9dFAuI"
+ },
+ "mokka-house/assets/img/gallery-1.jpg": {
+  "query": "cozy cafe interior tables chairs plants",
+  "photographer": "Janelle Ang",
+  "source": "https://unsplash.com/photos/a-bright-cafe-interior-with-plants-and-tables-knVcZCTAq0Q"
+ },
+ "mokka-house/assets/img/gallery-2.jpg": {
+  "query": "coffee cup saucer wooden table",
+  "photographer": "T",
+  "source": "https://unsplash.com/photos/a-cup-of-coffee-with-latte-art-on-a-saucer-UWidxu7nZNg"
+ },
+ "mokka-house/assets/img/gallery-3.jpg": {
+  "query": "bakery pastry display case",
+  "photographer": "Yeh Xintong",
+  "source": "https://unsplash.com/photos/breads-in-display-shelf-go3DT3PpIw4"
+ },
+ "mokka-house/assets/img/gallery-4.jpg": {
+  "query": "cafe window seat cozy corner",
+  "photographer": "Long Chung",
+  "source": "https://unsplash.com/photos/sunlight-streams-through-a-window-onto-two-bar-stools-EGU0c37idAA"
+ },
+ "mokka-house/assets/img/gallery-5.jpg": {
+  "query": "hands holding coffee cup cafe",
+  "photographer": "Byron Breytenbach",
+  "source": "https://unsplash.com/photos/person-holding-white-ceramic-mug-with-coffee-4_kDEqzjM0o"
+ },
+ "mokka-house/assets/img/gallery-6.jpg": {
+  "query": "coffee shop counter barista working",
+  "photographer": "Joshua Rodriguez",
+  "source": "https://unsplash.com/photos/man-buying-coffee-on-counter-f7zm5TDOi4g"
+ },
+ "drive-force/assets/img/hero-main.jpg": {
+  "query": "car repair garage mechanic dark moody",
+  "photographer": "Marcel Strauß",
+  "source": "https://unsplash.com/photos/red-car-screengrab-G5BKG0DBrEE"
+ },
+ "drive-force/assets/img/about-workshop.jpg": {
+  "query": "auto repair shop interior car lift",
+  "photographer": "Mustafa Sheikhmouss",
+  "source": "https://unsplash.com/photos/car-repair-shop-with-hydraulic-lifts-kEOhAXRX4zg"
+ },
+ "drive-force/assets/img/team-2.jpg": {
+  "query": "female auto mechanic working car",
+  "photographer": "Darren Richardson",
+  "source": "https://unsplash.com/photos/a-woman-holding-a-wrench-in-a-garage-iY0GFYADmU0"
+ },
+ "drive-force/assets/img/team-3.jpg": {
+  "query": "car technician engine work gloves",
+  "photographer": "Sten Rademaker",
+  "source": "https://unsplash.com/photos/mechanic-working-on-car-engine-UZUzvJEvKnI"
+ },
+ "drive-force/assets/img/equip-1.jpg": {
+  "query": "tire changer machine wheel service",
+  "photographer": "Enis Yavuz",
+  "source": "https://unsplash.com/photos/person-holding-black-and-gray-metal-tool-CsYaNzll_rA"
+ },
+ "drive-force/assets/img/equip-2.jpg": {
+  "query": "car hydraulic lift workshop",
+  "photographer": "Anastasiia Krutota",
+  "source": "https://unsplash.com/photos/red-car-parked-in-front-of-store-otf4dQgdNqo"
+ },
+ "drive-force/assets/img/equip-3.jpg": {
+  "query": "tools wall wrenches garage organized",
+  "photographer": "Nina Mercado",
+  "source": "https://unsplash.com/photos/brown-and-gray-metal-tools-e9YFrEBWit8"
+ },
+ "flore-atelier/assets/img/hero-main.jpg": {
+  "query": "flower bouquet pastel pink elegant",
+  "photographer": "Paula Brustur",
+  "source": "https://unsplash.com/photos/pink-rose-bouquet-X1VzjERnAhg"
+ },
+ "flore-atelier/assets/img/coll-1.jpg": {
+  "query": "rose bouquet elegant flowers",
+  "photographer": "Rikonavt",
+  "source": "https://unsplash.com/photos/pink-roses-in-close-up-photography-oEWdQsbRVZk"
+ },
+ "flore-atelier/assets/img/coll-2.jpg": {
+  "query": "white peony flowers bouquet",
+  "photographer": "Aleksandr Zaitsev",
+  "source": "https://unsplash.com/photos/a-white-flower-with-green-leaves-in-a-vase-jtwQieCbaGA"
+ },
+ "flore-atelier/assets/img/coll-3.jpg": {
+  "query": "dried flowers bouquet boho",
+  "photographer": "Jess moe",
+  "source": "https://unsplash.com/photos/white-flowers-on-brown-clay-pot-PbUzvmAmXmk"
+ },
+ "flore-atelier/assets/img/cat-tulips.jpg": {
+  "query": "pink tulips bouquet spring",
+  "photographer": "Lisa Verena Pape",
+  "source": "https://unsplash.com/photos/red-and-pink-flowers-GpDoS0dh43o"
+ },
+ "flore-atelier/assets/img/cat-peony.jpg": {
+  "query": "white peonies closeup flowers",
+  "photographer": "Sixteen Miles Out",
+  "source": "https://unsplash.com/photos/a-vase-filled-with-white-flowers-on-top-of-a-table-qXfItYLY3Kg"
+ },
+ "flore-atelier/assets/img/cat-hydrangea.jpg": {
+  "query": "hydrangea bouquet pastel",
+  "photographer": "Hong Nguyen",
+  "source": "https://unsplash.com/photos/a-bouquet-of-delicate-flowers-in-pink-wrapping-8CsV7FVwTFo"
+ },
+ "flore-atelier/assets/img/cat-wild.jpg": {
+  "query": "mixed wildflower bouquet rustic",
+  "photographer": "Niklas Ohlrogge (niamoh.de)",
+  "source": "https://unsplash.com/photos/assorted-color-flowers-on-brown-wood-74QmIJDTD-c"
+ },
+ "flore-atelier/assets/img/cat-orchid.jpg": {
+  "query": "orchid plant pot elegant interior",
+  "photographer": "Giuseppe Argenziano",
+  "source": "https://unsplash.com/photos/black-and-white-orchids-overlooking-a-city-skyline-ZiZPkS0gkGs"
+ },
+ "flore-atelier/assets/img/cat-market.jpg": {
+  "query": "flower market spring buckets",
+  "photographer": "Alana Harris",
+  "source": "https://unsplash.com/photos/pink-tulips-4IfHWBdMJRc"
+ },
+ "flore-atelier/assets/img/cat-lavender.jpg": {
+  "query": "lavender bouquet purple",
+  "photographer": "Lesli Whitecotton",
+  "source": "https://unsplash.com/photos/a-vase-filled-with-purple-flowers-on-top-of-a-table-874f_9XPpKc"
+ },
+ "flore-atelier/assets/img/cat-carnation.jpg": {
+  "query": "carnation bouquet pastel soft",
+  "photographer": "Museum of New Zealand Te Papa Tongarewa",
+  "source": "https://unsplash.com/photos/abstract-pattern-with-soft-brushstrokes-v4dXLnGhOrE"
+ },
+ "flore-atelier/assets/img/seas-tulips.jpg": {
+  "query": "spring tulips field bloom",
+  "photographer": "Esther Gorlee",
+  "source": "https://unsplash.com/photos/red-tulip-flowers-under-calm-blue-sky--uGmFjqkHFU"
+ },
+ "flore-atelier/assets/img/seas-autumn.jpg": {
+  "query": "autumn bouquet warm tones flowers",
+  "photographer": "Annie Spratt",
+  "source": "https://unsplash.com/photos/bouquet-of-of-roses-01Wa3tPoQQ8"
+ },
+ "flore-atelier/assets/img/seas-wedding.jpg": {
+  "query": "wedding bouquet white flowers",
+  "photographer": "The Now Time",
+  "source": "https://unsplash.com/photos/a-bouquet-of-white-flowers-sitting-on-top-of-a-table-mcHcSEI77NU"
+ },
+ "flore-atelier/assets/img/story-florist.jpg": {
+  "query": "florist hands wrapping flowers craft",
+  "photographer": "Marianne Krohn",
+  "source": "https://unsplash.com/photos/a-pair-of-scissors-sitting-on-top-of-a-piece-of-paper-ZwzxRCEwkrQ"
+ },
+ "drive-force/assets/img/team-1.jpg": {
+  "query": "car mechanic engine repair (unsplash search)",
+  "photographer": "Unsplash",
+  "source": "https://unsplash.com/s/photos/car-mechanic-engine-repair"
+ },
+ "drive-force/assets/img/diag-photo.jpg": {
+  "query": "car diagnostics scanner tablet (unsplash search)",
+  "photographer": "Unsplash",
+  "source": "https://unsplash.com/s/photos/auto-diagnostics-scanner-oBD"
+ }
+}

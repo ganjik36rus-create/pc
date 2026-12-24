@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOKKA HOUSE — авторская кофейня в центре города (демо-сайт)</title>
+<meta name="description" content="MOKKA HOUSE — демонстрационный сайт современной авторской кофейни: сезонное меню, десерты ручной работы, бронирование столиков онлайн. Пример сайта, созданного веб-студией Lsk Home PC.">
+<meta name="theme-color" content="#2E1F16">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MOKKA HOUSE — авторская кофейня (демо)">
+<meta property="og:description" content="Зерно свежей обжарки, десерты ручной работы и спокойный ритм. Демонстрационный сайт веб-студии Lsk Home PC.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E1F16'/%3E%3Cpath d='M17 26h22v12a11 11 0 0 1-22 0z' fill='%23C98A4B'/%3E%3Cpath d='M39 29h5a5 5 0 0 1 0 10h-5' stroke='%23C98A4B' stroke-width='3.5' fill='none'/%3E%3Cpath d='M23 19c0-3 3-3 3-6M30 19c0-3 3-3 3-6' stroke='%23F6EFE4' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="MOKKA HOUSE — на главную">Mokka<span>House</span><i aria-hidden="true">☕</i></a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="#story">История</a></li>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#popular">Популярное</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+79000000000">+7 (900) 000-00-00</a>
+      <a class="btn btn-primary btn-sm" href="#booking">Забронировать стол</a>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <nav aria-label="Мобильная навигация">
+    <ul>
+      <li><a href="#story">История</a></li>
+      <li><a href="#menu">Меню</a></li>
+      <li><a href="#popular">Популярное</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#booking">Бронирование</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a class="btn btn-primary" href="#booking">Забронировать стол</a>
+    <a href="tel:+79000000000">+7 (900) 000-00-00</a>
+    <p>Ежедневно 8:00–22:00<br>ул. Кофейная, 12 — демо-адрес</p>
+  </div>
+</div>
+<main id="main">
+
+<!-- ============ ГЛАВНЫЙ ЭКРАН ============ -->
+<section class="hero" aria-label="Главное">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="overline reveal">Авторская кофейня · свежая обжарка</p>
+      <h1 class="reveal" style="--d:.08s">Кофе, ради которого хочется <em>замедлиться</em></h1>
+      <p class="lead reveal" style="--d:.16s">Зерно свежей обжарки, десерты ручной работы и спокойный ритм в центре города. Заходите на одну чашку — оставайтесь на весь день.</p>
+      <div class="hero-cta reveal" style="--d:.24s">
+        <a class="btn btn-primary" href="#booking">Забронировать стол</a>
+        <a class="btn btn-ghost" href="#menu">Смотреть меню <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="hero-meta reveal" style="--d:.32s">Ежедневно 8:00–22:00 · ул. Кофейная, 12 (демо)</p>
+    </div>
+    <div class="hero-media reveal" style="--d:.2s">
+      <figure class="hero-photo">
+        <img src="assets/img/hero-main.jpg" alt="Светлый зал кофейни MOKKA HOUSE с деревянными столами и растениями" width="1200" height="1500" fetchpriority="high">
+      </figure>
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="hero-chip" aria-hidden="true"><span class="dot"></span> Открыто сейчас — до 22:00</div>
+      <div class="spin-badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <defs><path id="circlePath" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text><textPath href="#circlePath">SPECIALTY COFFEE · FRESH ROAST · MOKKA HOUSE ·&nbsp;</textPath></text>
+        </svg>
+        <span class="spin-badge-core">☕</span>
+      </div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#story" aria-label="Листайте вниз"><span></span></a>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Свежая обжарка ✦ Десерты ручной работы ✦ Зерно из Эфиопии, Кении и Бразилии ✦ Фильтр-кофе V60 ✦ Уютный зал ✦</span>
+    <span>Свежая обжарка ✦ Десерты ручной работы ✦ Зерно из Эфиопии, Кении и Бразилии ✦ Фильтр-кофе V60 ✦ Уютный зал ✦</span>
+  </div>
+</div>
+
+<!-- ============ ИСТОРИЯ ============ -->
+<section class="section story" id="story">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">01</span>
+      <p class="overline">Наша философия</p>
+      <h2>Мы открылись, чтобы у города появилось <em>медленное место</em></h2>
+    </div>
+    <div class="story-grid">
+      <div class="story-text reveal">
+        <p class="dropcap">MOKKA HOUSE начался с маленькой обжарочной машины на кухне и упрямой идеи: хороший кофе не должен быть суетой. Мы обжариваем зерно небольшими партиями, готовим десерты каждое утро и знаем всех наших гостей по именам.</p>
+        <p>Каждое утро мы отбираем зелёное зерно у проверенных поставщиков из Эфиопии, Кении и Бразилии. Каждую чашку бариста пробует сам — так мы держим планку, ради которой всё это началось.</p>
+        <blockquote>
+          «Мы верим, что чашка кофе — это маленький получас отпуска посреди дня. Пусть он будет вкусным».
+          <cite>— команда MOKKA HOUSE</cite>
+        </blockquote>
+      </div>
+      <div class="story-media reveal" style="--d:.15s">
+        <figure class="story-photo-1"><img src="assets/img/story-barista.jpg" alt="Бариста готовит кофе за стойкой кофейни" loading="lazy" width="900" height="1200"></figure>
+        <figure class="story-photo-2"><img src="assets/img/story-beans.jpg" alt="Свежеобжаренный кофе в зёрнах крупным планом" loading="lazy" width="900" height="700"></figure>
+        <span class="story-stamp" aria-hidden="true">EST.<br>2019</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ МЕНЮ ============ -->
+<section class="section menu" id="menu">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">02</span>
+      <p class="overline">Сезонное меню</p>
+      <h2>Всё, чем мы <em>гордимся</em></h2>
+    </div>
+
+    <div class="menu-tabs reveal" role="tablist" aria-label="Категории меню">
+      <button class="menu-tab is-active" type="button" data-filter="all" role="tab" aria-selected="true">Всё</button>
+      <button class="menu-tab" type="button" data-filter="coffee" role="tab" aria-selected="false">Кофе</button>
+      <button class="menu-tab" type="button" data-filter="dessert" role="tab" aria-selected="false">Десерты</button>
+      <button class="menu-tab" type="button" data-filter="breakfast" role="tab" aria-selected="false">Завтраки</button>
+      <button class="menu-tab" type="button" data-filter="lunch" role="tab" aria-selected="false">Ланч</button>
+    </div>
+
+    <div class="menu-board reveal">
+      <div class="menu-group" data-cat="coffee">
+        <h3><span aria-hidden="true">☕</span> Кофе</h3>
+        <ul class="menu-list">
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Эспрессо классический</span><span class="mi-desc">Зерно Эфиопия Иргачефф, ноты тёмного шоколада и апельсиновой цедры</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">190 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Флэт уайт</span><span class="mi-desc">Двойной эспрессо и бархатное молоко, сбалансированная сладость</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">290 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Капучино на альтернативном молоке</span><span class="mi-desc">Овсяное, миндальное или коровье — на ваш выбор</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">330 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Латте «Домашний»</span><span class="mi-desc">С домашним карамельным соусом и щепоткой морской соли</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">360 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Фильтр-кофе V60</span><span class="mi-desc">Зерно недели: Кения, Колумбия или Бразилия — спрашивайте бариста</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">350 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Раф солёная карамель</span><span class="mi-desc">Сливочный, с карамелью и морской солью</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">390 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Айс латте на кокосовом</span><span class="mi-desc">Холодный латте на кокосовом молоке со льдом и ванильной ноткой</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">340 ₽</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-cat="dessert">
+        <h3><span aria-hidden="true">🍰</span> Десерты</h3>
+        <ul class="menu-list">
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Тирамису классический</span><span class="mi-desc">Маскарпоне, савоярди пропитанное эспрессо, какао</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">420 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Сан-Себастьян чизкейк</span><span class="mi-desc">Запечённый при низкой температуре, с нежной серединой</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">440 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Кинамон ролл</span><span class="mi-desc">Тёплая булочка с корицей и глазурью из сливочного сыра</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">320 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Миндальный круассан</span><span class="mi-desc">Слоёное тесто с миндальным кремом</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">280 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Медовик по семейному рецепту</span><span class="mi-desc">Тонкие медовые коржи со сметанным кремом</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">380 ₽</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-cat="breakfast">
+        <h3><span aria-hidden="true">🍳</span> Завтраки <small>(до 12:00)</small></h3>
+        <ul class="menu-list">
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Авокадо-тост с яйцом пашот</span><span class="mi-desc">Хлеб на закваске, авокадо, мягкий яичный желток</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">490 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Сырники со сметаной и ягодным соусом</span><span class="mi-desc">Домашний творог, подаём тёплыми</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">430 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Овсяная каша с печёной грушей</span><span class="mi-desc">С карамельным соусом и обжаренным миндалём</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">320 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Омлет с томатами и зеленью</span><span class="mi-desc">Три яйца, свежие травы, тост из закваски</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">410 ₽</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-cat="lunch">
+        <h3><span aria-hidden="true">🥗</span> Ланч</h3>
+        <ul class="menu-list">
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Паста карбонара</span><span class="mi-desc">С пармезаном, чёрным перцем и хрустящим беконом</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">520 ₽</span></li>
+          <li class="menu-item"><div class="mi-main"><span class="mi-name">Салат «Цезарь» с курицей гриль</span><span class="mi-desc">С гренками и пармезаном выдержкой 6 месяцев</span></div><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">480 ₽</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="menu-note reveal">Все цены — демонстрационные. Десерты каждый день заканчиваются к вечеру — бронируйте столик заранее.</p>
+  </div>
+</section>
+
+<!-- ============ ПОПУЛЯРНОЕ ============ -->
+<section class="section tint" id="popular">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">03</span>
+      <p class="overline">Любимцы гостей</p>
+      <h2>Популярное <em>каждый день</em></h2>
+    </div>
+    <div class="pop-grid">
+      <article class="pop-card pop-featured reveal">
+        <div class="pop-media"><img src="assets/img/pop-cappuccino.jpg" alt="Капучино с карамельным узором в чашке на блюдце" width="900" height="1100" loading="lazy"></div>
+        <div class="pop-body"><span class="pop-tag">Хит</span><h3>Латте «Домашний» с солёной карамелью</h3><p>Наш фирменный латте на альтернативном молоке с домашним карамельным соусом. Гости просят добавить двойную порцию соуса — проверено.</p><div class="pop-foot"><span class="mi-price">360 ₽</span><a class="link-arrow" href="#booking">Попробовать →</a></div></div>
+      </article>
+      <article class="pop-card reveal" style="--d:.05s">
+        <div class="pop-media"><img src="assets/img/pop-espresso.jpg" alt="Свежеприготовленный эспрессо в прозрачной чашке" width="800" height="800" loading="lazy"></div>
+        <div class="pop-body"><span class="pop-tag">Обжарка недели</span><h3>Эспрессо Эфиопия Иргачефф</h3><p>Чистый, плотный, с апельсиновой цедрой в послевкусии.</p><div class="pop-foot"><span class="mi-price">190 ₽</span></div></div>
+      </article>
+      <article class="pop-card reveal" style="--d:.1s">
+        <div class="pop-media"><img src="assets/img/pop-croissant.jpg" alt="Миндальный круассан на тарелке" width="800" height="800" loading="lazy"></div>
+        <div class="pop-body"><span class="pop-tag">Свежее из печи</span><h3>Миндальный круассан</h3><p>Слоёное тесто на сливочном масле, миндальный крем.</p><div class="pop-foot"><span class="mi-price">280 ₽</span></div></div>
+      </article>
+      <article class="pop-card reveal" style="--d:.15s">
+        <div class="pop-media"><img src="assets/img/pop-cheesecake.jpg" alt="Кусочек чизкейка сан-себастьян на тарелке" width="800" height="800" loading="lazy"></div>
+        <div class="pop-body"><span class="pop-tag">Выбор бариста</span><h3>Сан-Себастьян чизкейк</h3><p>Запечённый при низкой температуре, с нежной серединой.</p><div class="pop-foot"><span class="mi-price">440 ₽</span></div></div>
+      </article>
+      <article class="pop-card reveal" style="--d:.2s">
+        <div class="pop-media"><img src="assets/img/pop-toast.jpg" alt="Авокадо-тост с яйцом пашот и зеленью" width="800" height="800" loading="lazy"></div>
+        <div class="pop-body"><span class="pop-tag">Завтраки</span><h3>Авокадо-тост с яйцом пашот</h3><p>Хлеб на закваске, авокадо, мягкий жёлток.</p><div class="pop-foot"><span class="mi-price">490 ₽</span></div></div>
+      </article>
+      <article class="pop-card reveal" style="--d:.25s">
+        <div class="pop-media"><img src="assets/img/pop-tiramisu.jpg" alt="Тирамису в стеклянном бокале, присыпанное какао" width="800" height="800" loading="lazy"></div>
+        <div class="pop-body"><span class="pop-tag">Классика</span><h3>Тирамису классический</h3><p>Маскарпоне, савоярди, эспрессо и какао.</p><div class="pop-foot"><span class="mi-price">420 ₽</span></div></div>
+      </article>
+      <article class="pop-card reveal" style="--d:.3s">
+        <div class="pop-media"><img src="assets/img/pop-cinnamon.jpg" alt="Кинамон ролл с корицей и глазурью" width="800" height="800" loading="lazy"></div>
+        <div class="pop-body"><span class="pop-tag">Новинка</span><h3>Кинамон ролл</h3><p>Тёплая булочка с корицей и сливочно-сырной глазурью.</p><div class="pop-foot"><span class="mi-price">320 ₽</span></div></div>
+      </article>
+      <article class="pop-card reveal" style="--d:.35s">
+        <div class="pop-media"><img src="assets/img/pop-icedlatte.jpg" alt="Айс латте в высоком стакане со льдом" width="800" height="800" loading="lazy"></div>
+        <div class="pop-body"><span class="pop-tag">Летний хит</span><h3>Айс латте на кокосовом</h3><p>Холодный, лёгкий, с тропической ноткой.</p><div class="pop-foot"><span class="mi-price">340 ₽</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ГАЛЕРЕЯ ============ -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">04</span>
+      <p class="overline">Атмосфера</p>
+      <h2>Галерея <em>интерьера</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <button class="g-item g-tall reveal" type="button" data-full="assets/img/gallery-1.jpg" data-caption="Сердце кофейни — зал на два этажа"><img src="assets/img/gallery-1.jpg" alt="Просторный зал кофейни с деревянной мебелью и растениями" width="900" height="1300" loading="lazy"><span class="g-cap">Зал кофейни</span></button>
+      <button class="g-item reveal" style="--d:.05s" type="button" data-full="assets/img/gallery-2.jpg" data-caption="Свежая обжарка — подаём на фильтре и эспрессо"><img src="assets/img/gallery-2.jpg" alt="Чашка кофе на деревянном столе крупным планом" width="1000" height="750" loading="lazy"><span class="g-cap">Свежая обжарка</span></button>
+      <button class="g-item reveal" style="--d:.1s" type="button" data-full="assets/img/gallery-3.jpg" data-caption="Витрина с десертами ручной работы"><img src="assets/img/gallery-3.jpg" alt="Витрина с пирожными и десертами в кофейне" width="1000" height="750" loading="lazy"><span class="g-cap">Витрина десертов</span></button>
+      <button class="g-item reveal" style="--d:.15s" type="button" data-full="assets/img/gallery-4.jpg" data-caption="Светлые углы у окон — любимое место гостей"><img src="assets/img/gallery-4.jpg" alt="Уголок кофейни у большого окна с растениями" width="900" height="1200" loading="lazy"><span class="g-cap">У окна</span></button>
+      <button class="g-item reveal" style="--d:.2s" type="button" data-full="assets/img/gallery-5.jpg" data-caption="Каждая чашка — ручная работа бариста"><img src="assets/img/gallery-5.jpg" alt="Бариста готовит кофе за стойкой" width="1000" height="750" loading="lazy"><span class="g-cap">За стойкой</span></button>
+      <button class="g-item reveal" style="--d:.25s" type="button" data-full="assets/img/gallery-6.jpg" data-caption="Детали, которые создают настроение"><img src="assets/img/gallery-6.jpg" alt="Декоративные детали интерьера кофейни" width="1000" height="750" loading="lazy"><span class="g-cap">Детали</span></button>
+    </div>
+    <p class="gallery-hint reveal">Нажмите на фото, чтобы рассмотреть ближе</p>
+  </div>
+</section>
+
+<!-- ============ БРОНИРОВАНИЕ ============ -->
+<section class="section booking" id="booking">
+  <div class="booking-bg" aria-hidden="true"></div>
+  <div class="container booking-grid">
+    <div class="booking-info reveal">
+      <span class="section-num light">05</span>
+      <p class="overline light">Бронирование</p>
+      <h2>Займите свой стол <em>заранее</em></h2>
+      <p>По пятницам и вкусным выходным зал заполняется быстро — лучше забронировать столик заранее. Мы подтвердим бронь по телефону в течение 15 минут.</p>
+      <ul class="booking-facts">
+        <li><strong>Время работы</strong>Пн–Пт 8:00–22:00 · Сб–Вс 9:00–23:00</li>
+        <li><strong>Телефон</strong><a href="tel:+79000000000">+7 (900) 000-00-00</a></li>
+        <li><strong>Адрес</strong>ул. Кофейная, 12 — первый этаж (демо)</li>
+      </ul>
+    </div>
+    <div class="booking-card reveal" style="--d:.1s">
+      <form id="booking-form" novalidate>
+        <h3>Забронировать столик</h3>
+        <div class="field-row">
+          <div class="field"><label for="b-name">Ваше имя</label><input type="text" id="b-name" name="name" autocomplete="name" placeholder="Анна" required><span class="field-error" data-for="b-name"></span></div>
+          <div class="field"><label for="b-phone">Телефон</label><input type="tel" id="b-phone" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required><span class="field-error" data-for="b-phone"></span></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="b-date">Дата</label><input type="date" id="b-date" name="date" required><span class="field-error" data-for="b-date"></span></div>
+          <div class="field"><label for="b-time">Время</label><select id="b-time" name="time" required><option value="">—</option><option>08:30</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option></select><span class="field-error" data-for="b-time"></span></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="b-guests">Гостей</label><select id="b-guests" name="guests" required><option value="1">1 гость</option><option value="2" selected>2 гостя</option><option value="3">3 гостя</option><option value="4">4 гостя</option><option value="5">5 гостей</option><option value="6">6+ — перезвоним</option></select></div>
+          <div class="field"><label for="b-note">Пожелание <small>(необязательно)</small></label><input type="text" id="b-note" name="note" placeholder="Столик у окна"></div>
+        </div>
+        <label class="consent"><input type="checkbox" id="b-agree" required> Согласен(а) на обработку данных — это демонстрационная форма, ничего никуда не отправляется.</label>
+        <span class="field-error" data-for="b-agree"></span>
+        <button class="btn btn-primary btn-block" type="submit">Отправить заявку</button>
+      </form>
+      <div class="booking-success" id="booking-success" hidden role="status">
+        <span class="success-mark" aria-hidden="true">✓</span>
+        <h3>Заявка принята!</h3>
+        <p id="booking-summary"></p>
+        <p class="muted">Это демонстрационная форма: данные никуда не отправлены. В реальном проекте заявка приходит владельцу в мессенджер или на почту.</p>
+        <button class="btn btn-ghost" type="button" id="booking-again">Забронировать ещё раз</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ КОНТАКТЫ ============ -->
+<section class="section contacts" id="contacts">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-num">06</span>
+      <p class="overline">Как нас найти</p>
+      <h2>Контакты и <em>адрес</em></h2>
+    </div>
+    <div class="contacts-grid">
+      <div class="contact-card reveal"><span class="c-ico" aria-hidden="true">📍</span><h3>Адрес</h3><p>ул. Кофейная, 12<br>первый этаж, вход со двора<br><em>(демонстрационный адрес)</em></p></div>
+      <div class="contact-card reveal" style="--d:.05s"><span class="c-ico" aria-hidden="true">🕗</span><h3>Часы работы</h3><p>Пн–Пт: 8:00–22:00<br>Сб–Вс: 9:00–23:00<br><em>Кухня до 21:30</em></p></div>
+      <div class="contact-card reveal" style="--d:.1s"><span class="c-ico" aria-hidden="true">📞</span><h3>Связь</h3><p><a href="tel:+79000000000">+7 (900) 000-00-00</a><br><a href="mailto:hello@mokkahouse.demo">hello@mokkahouse.demo</a><br><em>(демо-контакты)</em></p></div>
+      <div class="map-card reveal" style="--d:.15s" aria-hidden="true"><span class="map-pin"></span><span class="map-label">Мы здесь · ул. Кофейная, 12</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ ПОДВАЛ ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand"><a class="logo" href="#top">MOKKA&nbsp;HOUSE</a><p>Авторская кофейня: свежая обжарка, десерты ручной работы и спокойный ритм.</p></div>
+    <nav class="footer-nav" aria-label="Навигация в подвале"><a href="#story">История</a><a href="#menu">Меню</a><a href="#popular">Популярное</a><a href="#gallery">Галерея</a><a href="#booking">Бронирование</a></nav>
+    <div class="footer-contact"><a href="tel:+79000000000">+7 (900) 000-00-00</a><span>Ежедневно 8:00–22:00</span></div>
+  </div>
+  <div class="container footer-note"><p>Демонстрационный сайт, созданный как портфолио веб-студии. Все названия, цены, адреса и отзывы вымышлены.</p><p>© <span id="year">2026</span> MOKKA HOUSE · Demo project by LSK HOME PC</p></div>
+</footer>
+
+<!-- Лайтбокс галереи -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+  <button class="lb-close" type="button" aria-label="Закрыть">✕</button>
+  <figure><img src="" alt="" id="lb-img"><figcaption id="lb-cap"></figcaption></figure>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

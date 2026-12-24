@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Демо-сайты для бизнеса — Lsk Home PC</title>
+<meta name="description" content="Три живых демо-сайта для малого бизнеса: кафе, автосервис, цветочное ателье. Калькуляторы, корзины, формы — всё работает без сервера. Lsk Home PC, г. Лиски.">
+<style>
+:root{--bg:#14171b;--panel:#1c2127;--panel2:#222831;--line:#2e3640;--txt:#e8eaed;--mut:#9aa4af;--acc:#ff7a1a;--acc2:#ffb066}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+header.top{border-bottom:1px solid var(--line);padding:14px 0;position:sticky;top:0;background:rgba(20,23,27,.92);backdrop-filter:blur(8px);z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:800;font-size:18px;letter-spacing:.4px;text-decoration:none}
+.logo b{color:var(--acc)}
+.top a.tel{color:var(--txt);text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--line);padding:8px 14px;border-radius:999px;transition:.2s}
+.top a.tel:hover{border-color:var(--acc);color:var(--acc)}
+.hero{padding:72px 0 40px;text-align:center}
+.kick{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--acc);border:1px solid rgba(255,122,26,.4);border-radius:999px;padding:6px 14px;margin-bottom:22px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;font-weight:800;max-width:760px;margin:0 auto 16px}
+h1 em{font-style:normal;color:var(--acc)}
+.hero p.sub{color:var(--mut);max-width:620px;margin:0 auto;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:34px 0 10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:var(--acc)}
+.thumb{height:170px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:24px;letter-spacing:1px;color:#fff;text-align:center;padding:16px}
+.t-cafe{background:linear-gradient(135deg,#3b2a20,#7a4f2e 55%,#c98d5f)}
+.t-auto{background:linear-gradient(135deg,#191c20,#33383f 60%,#ff7a1a)}
+.t-flow{background:linear-gradient(135deg,#e9e2d4,#b9c7a6 60%,#8fa87b);color:#2f3a28}
+.card-b{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h2{font-size:20px;font-weight:700}
+.card .what{color:var(--mut);font-size:14.5px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;font-weight:600;color:var(--acc2);background:rgba(255,122,26,.1);border:1px solid rgba(255,122,26,.3);border-radius:999px;padding:3px 10px}
+.open{margin-top:6px;font-weight:700;color:var(--acc);font-size:15px}
+.card:hover .open{text-decoration:underline}
+section.note{padding:44px 0 8px}
+.panel{background:var(--panel2);border:1px solid var(--line);border-radius:18px;padding:26px 28px}
+.panel h3{font-size:19px;margin-bottom:12px}
+.panel ul{list-style:none;display:grid;gap:9px;color:var(--mut);font-size:15px}
+.panel li::before{content:"— ";color:var(--acc)}
+.cta{margin:44px 0 10px;text-align:center;background:linear-gradient(135deg,rgba(255,122,26,.14),rgba(255,122,26,.04));border:1px solid rgba(255,122,26,.35);border-radius:18px;padding:34px 24px}
+.cta h3{font-size:22px;margin-bottom:8px}
+.cta p{color:var(--mut);margin-bottom:18px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px;font-size:15px;transition:.2s}
+.btn.or{background:var(--acc);color:#14171b}
+.btn.or:hover{background:var(--acc2)}
+.btn.gl{border:1px solid var(--line);color:var(--txt)}
+.btn.gl:hover{border-color:var(--acc);color:var(--acc)}
+footer{padding:34px 0 40px;color:var(--mut);font-size:13.5px;text-align:center;border-top:1px solid var(--line);margin-top:46px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.hero{padding-top:48px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><b>LSK</b> HOME PC · веб-демо</a>
+  <a class="tel" href="tel:+79081338706">8 (908) 133-87-06</a>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kick">Портфолио · демонстрационные сайты</span>
+    <h1>Сайты, которые работают <em>без сервера и подписок</em></h1>
+    <p class="sub">Три живых примера для малого бизнеса: кафе, автосервис и цветочное ателье. Откройте любой и потыкайте — меню с корзиной, калькулятор ремонта, каталог с заказами. Всё уже включено в каждый такой сайт.</p>
+  </div>
+
+  <div class="grid">
+    <a class="card" href="mokka-house/index.html">
+      <div class="thumb t-cafe">MOKKA<br>HOUSE</div>
+      <div class="card-b">
+        <h2>Кофейня «Mokka House»</h2>
+        <p class="what">Тёплый сайт кофейни: меню с ценами, корзина на заказ, акции и часы работы.</p>
+        <div class="tags"><span class="tag">меню</span><span class="tag">корзина</span><span class="tag">формы</span></div>
+        <span class="open">Открыть сайт →</span>
+      </div>
+    </a>
+    <a class="card" href="drive-force/index.html">
+      <div class="thumb t-auto">DRIVE<br>FORCE</div>
+      <div class="card-b">
+        <h2>Автосервис «Drive Force»</h2>
+        <p class="what">Строгий сайт автосервиса: услуги, цены, калькулятор ремонта и запись на сервис.</p>
+        <div class="tags"><span class="tag">калькулятор</span><span class="tag">услуги</span><span class="tag">запись</span></div>
+        <span class="open">Открыть сайт →</span>
+      </div>
+    </a>
+    <a class="card" href="flore-atelier/index.html">
+      <div class="thumb t-flow">FLORE<br>ATELIER</div>
+      <div class="card-b">
+        <h2>Флористика «Flore Atelier»</h2>
+        <p class="what">Нежный сайт цветочного ателье: каталог букетов, фильтры и корзина с оформлением заказа.</p>
+        <div class="tags"><span class="tag">каталог</span><span class="tag">фильтры</span><span class="tag">корзина</span></div>
+        <span class="open">Открыть сайт →</span>
+      </div>
+    </a>
+  </div>
+
+  <section class="note"><div class="panel">
+    <h3>Что это такое и чем хорошо</h3>
+    <ul>
+      <li>Чистый HTML/CSS/JS без библиотек — открывается где угодно, хостинг не обязателен.</li>
+      <li>Адаптивность: одинаково удобно с телефона и с монитора.</li>
+      <li>Корзины и формы работают прямо в браузере (данные хранятся у посетителя).</li>
+      <li>Каждый сайт — отдельная папка: легко заменить фото, цены и контакты под реального клиента.</li>
+    </ul>
+  </div></section>
+
+  <div class="cta">
+    <h3>Нужен такой сайт для вашего дела?</h3>
+    <p>Сделаю под ваш бизнес: кафе, салон, автосервис, мастерская. Покажу примеры и назову срок.</p>
+    <div class="btns">
+      <a class="btn or" href="tel:+79081338706">Позвонить: 8 (908) 133-87-06</a>
+      <a class="btn gl" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Наверх ↑</a>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <p>Демонстрационные сайты-портфолио. Названия, цены и «отзывы» вымышлены; фотографии — стоковые (список в assets_sources.json).</p>
+  <p style="margin-top:6px">© 2026 Lsk Home PC · г. Лиски, Воронежская область</p>
+</div></footer>
+</body>
+</html>

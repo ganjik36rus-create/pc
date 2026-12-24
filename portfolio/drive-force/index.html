@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DRIVE FORCE — автосервис: диагностика и ремонт авто (демо-проект)</title>
+<meta name="description" content="Демонстрационный сайт современного автосервиса: компьютерная диагностика, ремонт двигателя и ходовой, ТО, шины. Калькулятор предварительной стоимости и онлайн-запись. Портфолио LSK HOME PC.">
+<meta name="theme-color" content="#0E1114">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DRIVE FORCE — автосервис (демо)">
+<meta property="og:description" content="Три цеха, компьютерная диагностика, честная смета до начала работ. Демонстрационный проект портфолио.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230E1114'/><path d='M14 42 30 14h8L22 42z' fill='%23E62B1E'/><path d='M30 50 46 22h8L38 50z' fill='%23F2F4F6'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300..700&family=Rubik:ital,wght@0,300..600;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">К основному содержимому</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="DRIVE FORCE — на главную"><span class="logo-bolt" aria-hidden="true"></span>DRIVE<b>FORCE</b></a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#diagnostics">Диагностика</a></li>
+        <li><a href="#prices">Цены</a></li>
+        <li><a href="#calc">Калькулятор</a></li>
+        <li><a href="#team">Команда</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+79000000001">+7 (900) 000-00-01</a>
+      <a class="btn btn-red btn-sm" href="#booking">Записаться</a>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <nav aria-label="Мобильная навигация">
+    <ul>
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#diagnostics">Диагностика</a></li>
+      <li><a href="#prices">Цены</a></li>
+      <li><a href="#calc">Калькулятор</a></li>
+      <li><a href="#team">Команда и оборудование</a></li>
+      <li><a href="#booking">Запись на сервис</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a class="btn btn-red" href="#booking">Записаться на обслуживание</a>
+    <a href="tel:+79000000001">+7 (900) 000-00-01</a>
+    <p>Пн–Сб 9:00–20:00 · ул. Промышленная, 7 — демо-адрес</p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ ПЕРВЫЙ ЭКРАН ============ -->
+<section class="hero" aria-label="Главное">
+  <div class="hero-gridlines" aria-hidden="true"></div>
+  <div class="container hero-wrap">
+    <div class="hero-content">
+      <p class="kicker reveal"><span class="kicker-line" aria-hidden="true"></span>Автосервис полного цикла · 3 цеха</p>
+      <h1 class="reveal" style="--d:.08s">РЕМОНТ БЕЗ МИФОВ.<br><span class="accent">СЕРВИС С ОТВЕТОМ</span> ЗА КАЖДЫЙ РУБЛЬ</h1>
+      <p class="lead reveal" style="--d:.16s">Компьютерная диагностика, ремонт двигателя и ходовой, ТО по регламенту. Смета согласуется с вами до начала работ — без «сюрпризов» на выдаче.</p>
+      <div class="hero-cta reveal" style="--d:.24s">
+        <a class="btn btn-red" href="#calc">Рассчитать стоимость</a>
+        <a class="btn btn-outline" href="#booking">Записаться на сервис <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="hero-stats reveal" style="--d:.32s">
+        <div><dt>9 лет</dt><dd>в городском автосервисе</dd></div>
+        <div><dt>14 000+</dt><dd>выполненных заказов-нарядов*</dd></div>
+        <div><dt>2 года</dt><dd>гарантия на работы**</dd></div>
+      </dl>
+    </div>
+    <div class="hero-media reveal" style="--d:.2s">
+      <figure class="hero-photo">
+        <img src="assets/img/hero-main.jpg" alt="Мастер автосервиса работает с автомобилем на подъёмнике" width="1600" height="1000" fetchpriority="high">
+      </figure>
+      <div class="hero-tag" aria-hidden="true"><span class="pulse-dot"></span> Свободные посты: <b>2 из 3</b></div>
+    </div>
+  </div>
+  <div class="hazard-strip" aria-hidden="true"></div>
+  <p class="hero-footnote">* и ** — демонстрационные данные вымышленного сервиса</p>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Компьютерная диагностика // Ремонт двигателя // Ходовая часть // ТО по регламенту // Развал-схождение // Замена масла и фильтров // Ремонт АКПП // Шиномонтаж //</span>
+    <span>Компьютерная диагностика // Ремонт двигателя // Ходовой часть // ТО по регламенту // Развал-схождение // Замена масла и фильтров // Ремонт АКПП // Шиномонтаж //</span>
+  </div>
+</div>
+
+<!-- ============ О КОМПАНИИ ============ -->
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <figure class="about-photo"><img src="assets/img/about-workshop.jpg" alt="Цех автосервиса с подъёмниками и оборудованием" loading="lazy" width="1400" height="900"></figure>
+      <div class="about-badge"><b>ISO-подход</b><span>к каждому заказ-наряду</span></div>
+    </div>
+    <div class="about-text">
+      <p class="kicker reveal"><span class="kicker-line" aria-hidden="true"></span>01 · О компании</p>
+      <h2 class="reveal" style="--d:.06s">МАЛЫЙ СЕРВИС<br>С <span class="accent">ЗАВОДСКОЙ</span> ДИСЦИПЛИНОЙ</h2>
+      <p class="reveal" style="--d:.12s">DRIVE FORCE — это три поста, пять мастеров и принцип, с которого всё началось: клиент должен понимать, за что платит. Поэтому мы показываем старые детали, объясняем находки на дианостике и согласуем каждую позицию сметы.</p>
+      <ul class="check-list reveal" style="--d:.18s">
+        <li>Дефектовка с фотофиксацией — присылаем отчёт в мессенджер</li>
+        <li>Оригиналы и проверенные аналоги на выбор, с ценами до работ</li>
+        <li>Хранение снятых деталей и заказ-нарядов 2 года</li>
+        <li>Подменный автомобиль при кузовном ремонте от 3 дней</li>
+      </ul>
+      <a class="btn btn-red reveal" style="--d:.24s" href="#booking">Поехали к делу</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ УСЛУГИ ============ -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>02 · Услуги</p>
+      <h2>ЧЕМ МЫ <span class="accent">ЗАНИМАЕМСЯ</span></h2>
+    </div>
+    <div class="filter-bar reveal" role="group" aria-label="Фильтр услуг по категориям">
+      <button class="filter-btn is-active" type="button" data-filter="all">ВСЕ</button>
+      <button class="filter-btn" type="button" data-filter="diag">Диагностика</button>
+      <button class="filter-btn" type="button" data-filter="repair">Ремонт</button>
+      <button class="filter-btn" type="button" data-filter="maint">ТО и обслуживание</button>
+      <button class="filter-btn" type="button" data-filter="wheels">Колёса</button>
+    </div>
+    <div class="services-grid" id="servicesGrid">
+      <article class="service-card reveal" data-cat="diag"><span class="svc-index">01</span><h3>Компьютерная диагностика</h3><p>Считываем и расшифровываем ошибки по всем блокам, проверяем живые параметры датчиков. Отчёт с рекомендациями — на руки.</p><span class="svc-price">от 900 ₽</span></article>
+      <article class="service-card reveal" data-cat="repair" style="--d:.05s"><span class="svc-index">02</span><h3>Ремонт двигателя</h3><p>От замены ремня ГРМ до капитального ремонта: дефектовка, замена вкладышей, Rings и прокладок, обкатка после сборки.</p><span class="svc-price">от 4 500 ₽</span></article>
+      <article class="service-card reveal" data-cat="repair" style="--d:.1s"><span class="svc-index">03</span><h3>Ходовая и подвеска</h3><p>Диагностика стоек, рычагов, сайлентблоков. Замена с последующей регулировкой углов установки колёс.</p><span class="svc-price">от 1 200 ₽</span></article>
+      <article class="service-card reveal" data-cat="maint"><span class="svc-index">04</span><h3>ТО по регламенту</h3><p>Масло, фильтры, свечи, тормозная жидкость — по регламенту производителя с отметкой в сервисной книжке.</p><span class="svc-price">от 2 800 ₽</span></article>
+      <article class="service-card reveal" data-cat="maint" style="--d:.05s"><span class="svc-index">05</span><h3>Ремонт АКПП</h3><p>Диагностика гидроблока и вариатора, замена масла аппаратом, ремонт мехатроника на стенде.</p><span class="svc-price">от 3 900 ₽</span></article>
+      <article class="service-card reveal" data-cat="diag" style="--d:.1s"><span class="svc-index">06</span><h3>Электрика и автозвук</h3><p>Поиск утечек тока, ремонт проводки, установка сигнализаций, магнитол и аудиосистем.</p><span class="svc-price">от 800 ₽</span></article>
+      <article class="service-card reveal" data-cat="wheels"><span class="svc-index">07</span><h3>Шиномонтаж и балансировка</h3><p>Сезонная переобувка за 40 минут, компьютерная балансировка, ремонт проколов жгутом и латкой.</p><span class="svc-price">от 1 600 ₽ / комплект</span></article>
+      <article class="service-card reveal" data-cat="wheels" style="--d:.05s"><span class="svc-index">08</span><h3>Развал-схождение 3D</h3><p>Трёхосевые стенды, регулировка по PASPORT и внутренним регламентам. Протокол «до/после».</p><span class="svc-price">от 2 500 ₽</span></article>
+    </div>
+    <p class="services-note reveal">Цены — демонстрационные, стартовые. Точная стоимость определяется после диагностики и фиксируется в заказ-наряде.</p>
+  </div>
+</section>
+
+<!-- ============ ДИАГНОСТИКА ============ -->
+<section class="section diagnostics" id="diagnostics">
+  <div class="container diag-grid">
+    <div class="diag-media reveal">
+      <figure><img src="assets/img/diag-photo.jpg" alt="Компьютерная диагностика автомобиля сканером" loading="lazy" width="1400" height="930"></figure>
+      <span class="diag-code" aria-hidden="true">// scan: OBD-II + дилерские протоколы</span>
+    </div>
+    <div class="diag-text">
+      <p class="kicker reveal"><span class="kicker-line" aria-hidden="true"></span>03 · Диагностика и ремонт</p>
+      <h2 class="reveal" style="--d:.06s">СНАЧАЛА ТОЧНЫЙ<br><span class="accent">ДИАГНОЗ</span>, ПОТОМ РЕШЕНИЕ</h2>
+      <ol class="step-list">
+        <li class="reveal"><b>Заезд и интервью.</b> Мастер записывает симптомы: когда, при каких условиях, что уже проверяли.</li>
+        <li class="reveal" style="--d:.07s"><b>Сканер + осмотр.</b> Читаем все блоки, смотрим live-данные, осматриваем узлы на подъёмнике с фотофиксацией.</li>
+        <li class="reveal" style="--d:.14s"><b>Смета и согласование.</b> Присылаем дефектовку в мессенджер: что сломано, варианты ремонта, цены до/после.</li>
+        <li class="reveal" style="--d:.21s"><b>Ремонт и контрольный тест-драйв.</b> После работ — проверка на стенде и маршрут не менее 10 км.</li>
+      </ol>
+      <a class="btn btn-red reveal" href="#booking">Записаться на диагностику</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЦЕНЫ ============ -->
+<section class="section prices" id="prices">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>04 · Прайс-лист</p>
+      <h2>ОСНОВНЫЕ РАБОТЫ И <span class="accent">ЦЕНЫ</span></h2>
+    </div>
+    <div class="price-table reveal" role="table" aria-label="Основные работы и цены">
+      <div class="pt-row pt-head" role="row"><span>Работа</span><span>Время</span><span>Цена</span></div>
+      <div class="pt-row" role="row"><span>Замена масла ДВС + фильтр масляный</span><span class="mono">30 мин</span><span class="price mono">от 900 ₽</span></div>
+      <div class="pt-row" role="row"><span>Компьютерная диагностика всех блоков</span><span class="mono">40 мин</span><span class="price mono">от 900 ₽</span></div>
+      <div class="pt-row pt-hot" role="row"><span>Замена ремня ГРМ (без доп. узлов)</span><span class="mono">3–5 ч</span><span class="price mono">от 4 500 ₽</span></div>
+      <div class="pt-row" role="row"><span>Диагностика ходовой на яме + дефектовка</span><span class="mono">25 мин</span><span class="price mono">600 ₽</span></div>
+      <div class="pt-row" role="row"><span>Замена стоек амортизатора (ось)</span><span class="mono">1.5 ч</span><span class="price mono">от 2 400 ₽</span></div>
+      <div class="pt-row pt-hot" role="row"><span>Развал-схождение 3D</span><span class="mono">1 ч</span><span class="price mono">от 2 500 ₽</span></div>
+      <div class="pt-row" role="row"><span>Шиномонтаж R13–R16 (4 колеса)</span><span class="mono">40 мин</span><span class="price mono">от 1 600 ₽</span></div>
+      <div class="pt-row" role="row"><span>Замена сцепления (механика, полный цикл)</span><span class="mono">6–8 ч</span><span class="price mono">от 9 800 ₽</span></div>
+    </div>
+    <p class="reveal">Не нашли свою работу? <a href="#calc">Посчитайте в калькуляторе</a> или пришлите список — составим смету за день.</p>
+  </div>
+</section>
+
+<!-- ============ КАЛЬКУЛЯТОР ============ -->
+<section class="section calc" id="calc">
+  <div class="container calc-wrap">
+    <div class="calc-panel reveal">
+      <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>05 · Калькулятор</p>
+      <h2>ПРЕДВАРИТЕЛЬНАЯ СТОИМОСТЬ<br><span class="accent">ЗА 30 СЕКУНД</span></h2>
+      <p class="calc-hint">Отметьте нужные работы — калькулятор соберёт предварительный диапазон. Точную смету мастер подтвердит после диагностики.</p>
+
+      <div class="calc-group" role="group" aria-label="Выбор услуг для расчёта">
+        <label class="calc-item"><input type="checkbox" data-price="900" data-time="40"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Компьютерная диагностика</span><span class="ci-price mono">900 ₽</span></label>
+        <label class="calc-item"><input type="checkbox" data-price="2800" data-time="90"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Полное ТО (масло + фильтры)</span><span class="ci-price mono">2 800 ₽</span></label>
+        <label class="calc-item"><input type="checkbox" data-price="4500" data-time="240"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Замена ремня ГРМ</span><span class="ci-price mono">4 500 ₽</span></label>
+        <label class="calc-item"><input type="checkbox" data-price="2400" data-time="90"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Замена стоек (одна ось)</span><span class="ci-price mono">2 400 ₽</span></label>
+        <label class="calc-item"><input type="checkbox" data-price="2500" data-time="60"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Развал-схождение 3D</span><span class="ci-price mono">2 500 ₽</span></label>
+        <label class="calc-item"><input type="checkbox" data-price="1600" data-time="40"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Шиномонтаж (комплект)</span><span class="ci-price mono">1 600 ₽</span></label>
+        <label class="calc-item"><input type="checkbox" data-price="3900" data-time="120"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Замена масла в АКПП (аппарат)</span><span class="ci-price mono">3 900 ₽</span></label>
+        <label class="calc-item"><input type="checkbox" data-price="800" data-time="60"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Поиск утечки электрики</span><span class="ci-price mono">800 ₽</span></label>
+      </div>
+
+      <div class="calc-group calc-opts" role="group" aria-label="Дополнительные условия">
+        <label class="calc-item"><input type="checkbox" id="optSuv" data-multiplier="1.15"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Внедорожник / кроссовер</span><span class="ci-price mono">×1.15</span></label>
+        <label class="calc-item"><input type="checkbox" id="optUrgent" data-multiplier="1.3"><span class="ci-box" aria-hidden="true"></span><span class="ci-name">Срочный ремонт (в течение дня)</span><span class="ci-price mono">×1.3</span></label>
+      </div>
+
+      <output class="calc-result" id="calcResult" for="calcResult" aria-live="polite">
+        <div class="cr-line"><span>Предварительно:</span><strong id="calcRange">от 0 ₽</strong></div>
+        <div class="cr-line cr-time"><span>Ориентировочное время работ:</span><strong id="calcTime">—</strong></div>
+        <p class="cr-note" id="calcNote">Отметьте хотя бы одну позицию.</p>
+      </output>
+      <button class="btn btn-red btn-block" type="button" id="calcToBooking">Обсудить расчёт с мастером →</button>
+    </div>
+    <aside class="calc-side reveal" style="--d:.15s" aria-label="Почему предварительный расчёт — не окончательная цена">
+      <h3>Как мы считаем честно</h3>
+      <ul>
+        <li><b class="mono">01</b> В калькуляторе — цены «от»: без запаса на неизвестные узлы.</li>
+        <li><b class="mono">02</b> После диагностики вы получаете точную смету с фото дефектовки.</li>
+        <li><b class="mono">03</b> Любое отклонение более 10% согласуется по телефону до работ.</li>
+      </ul>
+      <p class="calc-side-note">Калькулятор — демонстрационный: он считает по демо-прайсу и никуда не отправляет данные.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ ПРЕИМУЩЕСТВА ============ -->
+<section class="section advantages" aria-label="Преимущества сервиса">
+  <div class="container adv-grid">
+    <article class="adv-card reveal"><span class="adv-num mono">A1</span><h3>Смета до работ</h3><p>Ни одной позиции, которая не была согласована заранее.</p></article>
+    <article class="adv-card reveal" style="--d:.06s"><span class="adv-num mono">A2</span><h3>Гарантия 2 года</h3><p>На работы и установленные узлы — с фиксацией в заказ-наряде.</p></article>
+    <article class="adv-card reveal" style="--d:.12s"><span class="adv-num mono">A3</span><h3>Фотоотчёт</h3><p>Показываем снятые детали и процесс — даже если вы не в городе.</p></article>
+    <article class="adv-card reveal" style="--d:.18s"><span class="adv-num mono">A4</span><h3>Равный ценник</h3><p>Одна и та же работа стоит одинаково для всех клиентов.</p></article>
+  </div>
+</section>
+
+<!-- ============ КОМАНДА И ОБОРУДОВАНИЕ ============ -->
+<section class="section team" id="team">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>06 · Команда и оборудование</p>
+      <h2>ЛЮДИ И СТАНКИ, КОТОРЫМ <span class="accent">ДОВЕРЯЕШЬ</span></h2>
+    </div>
+    <div class="team-grid">
+      <figure class="member-card reveal"><img src="assets/img/team-1.jpg" alt="Мастер-приёмщик автосервиса" loading="lazy" width="800" height="1000"><figcaption><b>Артём</b><span>Руководитель сервиса · 12 лет стажа</span></figcaption></figure>
+      <figure class="member-card reveal" style="--d:.06s"><img src="assets/img/team-2.jpg" alt="Механик-диагност за работой" loading="lazy" width="800" height="1000"><figcaption><b>Ирина</b><span>Автоэлектрик и диагност · OBD, канбан-стенды</span></figcaption></figure>
+      <figure class="member-card reveal" style="--d:.12s"><img src="assets/img/team-3.jpg" alt="Автомеханик ремонтирует двигатель" loading="lazy" width="800" height="1000"><figcaption><b>Денис</b><span>Моторист · капремонт ДВС и АКПП</span></figcaption></figure>
+      <figure class="member-card equip reveal" style="--d:.18s"><img src="assets/img/equip-1.jpg" alt="Стенд для замены шин" loading="lazy" width="800" height="600"><figcaption><b class="mono">EQ-01</b><span>Шиномонтажный комплекс, до R22</span></figcaption></figure>
+      <figure class="member-card equip reveal" style="--d:.24s"><img src="assets/img/equip-2.jpg" alt="Гидравлический подъёмник в цехе" loading="lazy" width="800" height="600"><figcaption><b class="mono">EQ-02</b><span>Подъёмники 3 × 4 т, осевой стенд</span></figcaption></figure>
+      <figure class="member-card equip reveal" style="--d:.3s"><img src="assets/img/equip-3.jpg" alt="Инструментальный щит с гаечными ключами" loading="lazy" width="800" height="600"><figcaption><b class="mono">EQ-03</b><span>Организованный инструмент, теневой щит</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЗАПИСЬ ============ -->
+<section class="section booking" id="booking">
+  <div class="container booking-wrap">
+    <div class="booking-info reveal">
+      <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>07 · Запись</p>
+      <h2>ЗАПИШИСЬ НА СЕРВИС<br><span class="accent">БЕЗ ЗВОНКОВ</span></h2>
+      <p>Оставьте заявку — мастер перезвонит в течение 15 минут в рабочее время, уточнит симптомы и подберёт удобное окно на стенде.</p>
+      <ul class="booking-facts">
+        <li><b class="mono">/</b> Экстренные случаи — по телефону в приоритете</li>
+        <li><b class="mono">/</b> Возьмите СТС и сервисную книжку (если есть)</li>
+        <li><b class="mono">/</b> Заявка демонстрационная: данные никуда не уходят</li>
+      </ul>
+    </div>
+    <form class="booking-form reveal" id="bookingForm" style="--d:.12s" novalidate>
+      <h3>Запись на обслуживание</h3>
+      <div class="field-row">
+        <div class="field"><label for="f-name">Ваше имя</label><input type="text" id="f-name" name="name" autocomplete="name" required placeholder="Как к вам обращаться"><span class="field-error" data-for="f-name"></span></div>
+        <div class="field"><label for="f-phone">Телефон</label><input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="tel" required placeholder="+7 (___) ___-__-__"><span class="field-error" data-for="f-phone"></span></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="f-car">Автомобиль</label><input type="text" id="f-car" name="car" placeholder="Марка, модель, год" required><span class="field-error" data-for="f-car"></span></div>
+        <div class="field"><label for="f-service">Что нужно сделать</label>
+          <select id="f-service" name="service" required>
+            <option value="">— выберите —</option>
+            <option>Компьютерная диагностика</option>
+            <option>Ремонт двигателя</option>
+            <option>Ходовая и подвеска</option>
+            <option>ТО по регламенту</option>
+            <option>АКПП / вариатор</option>
+            <option>Электрика</option>
+            <option>Шиномонтаж / развал-схождение</option>
+            <option>Другое — опишу в комментарии</option>
+          </select><span class="field-error" data-for="f-service"></span></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="f-date">Желаемая дата</label><input type="date" id="f-date" name="date" required><span class="field-error" data-for="f-date"></span></div>
+        <div class="field"><label for="f-time">Время</label>
+          <select id="f-time" name="time" required>
+            <option value="">— выберите —</option>
+            <option>09:00–12:00</option><option>12:00–15:00</option><option>15:00–18:00</option><option>18:00–20:00</option>
+          </select><span class="field-error" data-for="f-time"></span></div>
+      </div>
+      <div class="field"><label for="f-note">Комментарий (симптомы, что беспокоит)</label><textarea id="f-note" name="note" rows="3" placeholder="Например: стук в подвеске на неровностях, горит Check"></textarea></div>
+      <label class="consent"><input type="checkbox" id="f-agree" required><span>Согласен(на) на обработку данных в демонстрационных целях</span></label>
+      <span class="field-error" data-for="f-agree"></span>
+      <button class="btn btn-red btn-block" type="submit">Отправить заявку</button>
+      <div class="booking-success" id="bookingSuccess" hidden role="status">
+        <span class="success-mark" aria-hidden="true">✓</span>
+        <h3>Заявка принята!</h3>
+        <p id="bookingSummary"></p>
+        <p class="muted">Демонстрационная форма: данные никуда не отправлены. В реальном проекте запись сразу приходит мастеру в мессенджер.</p>
+        <button class="btn btn-outline" type="button" id="bookingAgain">Записать ещё раз</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ КОНТАКТЫ ============ -->
+<section class="section contacts" id="contacts">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>08 · Контакты</p>
+      <h2>КАК <span class="accent">ДОЕХАТЬ</span></h2>
+    </div>
+    <div class="contacts-grid">
+      <article class="contact-card reveal"><span class="c-tag mono">ADDR</span><h3>Адрес</h3><p>ул. Промышленная, 7<br>ворота №2, въезд во двор<br><em>(демонстрационный адрес)</em></p></article>
+      <article class="contact-card reveal" style="--d:.06s"><span class="c-tag mono">TIME</span><h3>Часы работы</h3><p>Пн–Сб: 9:00–20:00<br>Вс: выходной<br><em>Экстренно — по договорённости</em></p></article>
+      <article class="contact-card reveal" style="--d:.12s"><span class="c-tag mono">COMM</span><h3>Связь</h3><p><a href="tel:+79000000001">+7 (900) 000-00-01</a><br><a href="mailto:service@driveforce.demo">service@driveforce.demo</a><br><em>(демо-контакты)</em></p></article>
+      <div class="map-card reveal" style="--d:.18s" aria-hidden="true"><span class="map-grid"></span><span class="map-pin"></span><span class="map-label">DRIVE FORCE · ул. Промышленная, 7</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand"><a class="logo" href="#top">DRIVE<b>FORCE</b></a><p>Современный автосервис: диагностика, ремонт и ТО с честной сметой.</p></div>
+    <nav class="footer-nav" aria-label="Навигация в подвале"><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#calc">Калькулятор</a><a href="#booking">Запись</a></nav>
+    <div class="footer-contact"><a href="tel:+79000000001">+7 (900) 000-00-01</a><span>Пн–Сб 9:00–20:00</span></div>
+  </div>
+  <div class="container footer-note"><p>Демонстрационный сайт портфолио. Все названия, цены, адреса и «отзывы» вымышлены и не являются публичной офертой.</p><p>© <span id="year">2026</span> DRIVE FORCE · Demo project by LSK HOME PC</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

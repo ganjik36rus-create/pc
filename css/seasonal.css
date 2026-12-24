@@ -1,0 +1,87 @@
+/* ============================================================
+   LSK HOME PC — СЕЗОННЫЙ СЛОЙ «PREMIUM WINTER · НГ 2027»
+   Всё под одним переключателем js/config.js → window.LSK_SEASON.enabled.
+   Нет класса season-on на <html> → сезонных эффектов нет вообще.
+   ============================================================ */
+
+/* базово: любой ny-элемент скрыт; включается только классом season-on */
+.ny-only{display:none}
+html.season-on .ny-only{display:block!important}
+html.season-on p.ny-only{display:inline-flex!important}
+html.season-on span.ny-only{display:inline-block!important}
+
+/* ---- тёплое зимнее свечение фоновых слоёв (золото сверху, серебро снизу) ---- */
+html.season-on .season-wash{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(60rem 38rem at 82% -12%, rgba(217,130,50,.07), transparent 62%),
+    radial-gradient(46rem 30rem at 8% 108%, rgba(150,180,220,.05), transparent 60%),
+    linear-gradient(180deg, transparent 70%, rgba(217,130,50,.022) 100%);
+}
+
+/* ---- canvas снега: под контентом, сквозь него не кликается ---- */
+.snow-canvas{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  display:block!important;
+}
+html.season-on .header,
+html.season-on main,
+html.season-on .footer{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){
+  html.season-on .snow-canvas{display:none!important}
+}
+
+/* ---- праздничная бейдж-плашка на главной ---- */
+.ny-pill{
+  align-items:center;gap:.55rem;
+  margin:0 0 1.15rem;
+  padding:.42rem 1rem;
+  width:max-content;max-width:100%;
+  border-radius:999px;
+  border:1px solid rgba(217,130,50,.35);
+  background:linear-gradient(120deg, rgba(217,130,50,.08), rgba(217,130,50,.025) 55%);
+  color:#E4CBA8;
+  font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;
+  box-shadow:0 8px 30px -14px rgba(217,130,50,.3), inset 0 1px 0 rgba(255,255,255,.06);
+}
+.ny-pill .flake{color:#D9A05E;font-size:1rem;line-height:1;filter:drop-shadow(0 0 6px rgba(217,140,60,.5))}
+
+/* ---- искра у логотипа ---- */
+.ny-spark{
+  color:#D9A05E;font-size:.6rem;line-height:1;align-self:flex-start;margin-left:-.28rem;
+  filter:drop-shadow(0 0 5px rgba(217,140,60,.5));
+}
+html.season-on .ny-spark{animation:sparkGlow 3.2s ease-in-out infinite alternate}
+@keyframes sparkGlow{
+  from{opacity:.55;transform:scale(.92)}
+  to{opacity:1;transform:scale(1.06)}
+}
+@media (prefers-reduced-motion:reduce){html.season-on .ny-spark{animation:none;opacity:1}}
+
+/* ---- тонкая золотая нить у подвала и мягкое свечение кнопок ---- */
+html.season-on .footer::before{
+  content:'';display:block;height:1px;margin-bottom:2.2rem;
+  background:linear-gradient(90deg, transparent, rgba(217,130,50,.4) 22%, rgba(217,130,50,.14) 50%, rgba(217,130,50,.4) 78%, transparent);
+}
+html.season-on .btn-primary{
+  box-shadow:0 10px 34px -12px rgba(217,130,50,.3), inset 0 1px 0 rgba(255,255,255,.18);
+}
+html.season-on .btn-primary:hover{
+  box-shadow:0 14px 40px -12px rgba(217,130,50,.38), inset 0 1px 0 rgba(255,255,255,.2);
+}
+
+/* ---- деликатный «иней» на карточках при наведении (едва заметно) ---- */
+html.season-on .card{position:relative}
+html.season-on .card::before{
+  content:'';position:absolute;top:-1px;left:6%;right:6%;height:1px;
+  background:linear-gradient(90deg, transparent, rgba(235,240,248,.28), transparent);
+  opacity:0;transition:opacity .45s var(--ease,.3s);
+}
+html.season-on .card:hover::before{opacity:.65}
+
+/* ---- мобильные: ещё спокойнее ---- */
+@media (max-width:767px){
+  html.season-on .season-wash{background:
+    radial-gradient(40rem 26rem at 85% -10%, rgba(217,130,50,.05), transparent 62%),
+    linear-gradient(180deg, transparent 75%, rgba(217,130,50,.016) 100%)}
+}

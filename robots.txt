@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /build.py
 
-Sitemap: https://ganjik36rus-create.github.io/pc/sitemap.xml
+Sitemap: https://ganjik36rus-create.github.io/pc/ sitemap.xml

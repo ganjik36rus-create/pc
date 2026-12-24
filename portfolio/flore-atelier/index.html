@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FLORE ATELIER — дизайнерское цветочное ателье · демо-сайт</title>
+<meta name="description" content="Демонстрационный сайт цветочного бутик-ателье: авторские букеты, композиции, сезонные предложения, доставка. Портфолио LSK HOME PC.">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">К основному содержимому</a>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="FLORE ATELIER — на главную">FLORE<span class="logo-thin">atelier</span></a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="#collections">Коллекции</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#seasonal">Сезонное</a>
+      <a href="#story">Ателье</a>
+      <a href="#delivery">Доставка</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" id="cartBtn" type="button" aria-label="Открыть корзину" aria-haspopup="dialog">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 7h12l1.2 12.2a1 1 0 0 1-1 1.1H5.8a1 1 0 0 1-1-1.1L6 7Z"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9"/></svg>
+        <span class="cart-count" id="cartCount" hidden>0</span>
+      </button>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <nav aria-label="Мобильная навигация">
+    <ul>
+      <li><a href="#collections">Коллекции</a></li>
+      <li><a href="#catalog">Каталог</a></li>
+      <li><a href="#seasonal">Сезонное</a></li>
+      <li><a href="#story">Ателье</a></li>
+      <li><a href="#delivery">Доставка</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a class="btn btn-solid" href="#catalog">Смотреть каталог</a>
+    <a href="tel:+79000000002">+7 (900) 000-00-02</a>
+    <p>Ежедневно 8:00–21:00 · ул. Садовая, 12 — демо-адрес</p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ ГЛАВНЫЙ ЭКРАН ============ -->
+<section class="hero" id="top" aria-label="Главное">
+  <span class="hero-blob hero-blob-1" aria-hidden="true"></span>
+  <span class="hero-blob hero-blob-2" aria-hidden="true"></span>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="kicker reveal"><span class="kicker-dot" aria-hidden="true"></span>Цветочное ателье · с 2016 года*</p>
+      <h1 class="reveal" style="--d:.08s">Цветы, которые<br><em>говорят за вас</em></h1>
+      <p class="lead reveal" style="--d:.16s">Авторские букеты ручной сборки из сезонных цветов. Собираем каждый композицию под настроение и повод — с фотоотчётом до доставки.</p>
+      <div class="hero-cta reveal" style="--d:.24s">
+        <a class="btn btn-solid" href="#catalog">Смотреть каталог</a>
+        <a class="btn btn-ghost" href="#collections">Наши коллекции</a>
+      </div>
+      <ul class="hero-notes reveal" style="--d:.32s" aria-label="Коротко о сервисе">
+        <li>Доставка в день заказа</li>
+        <li>Фото букета перед отправкой</li>
+        <li>Холодная логистика</li>
+      </ul>
+    </div>
+    <div class="hero-collage reveal" style="--d:.2s">
+      <figure class="hero-img-main"><img src="assets/img/hero-main.jpg" alt="Флорист собирает нежный букет из пионовидных тюльпанов" width="900" height="1150"></figure>
+      <figure class="hero-img-sub"><img src="assets/img/coll-2.jpg" alt="Композиция в пастельных оттенках" loading="lazy" width="560" height="700"></figure>
+      <p class="hero-chip" aria-hidden="true"><span class="chip-dot"></span>Собираем букеты за 40 минут</p>
+    </div>
+  </div>
+  <p class="hero-footnote reveal">* демонстрационный сайт портфолио — название, даты и цены вымышлены</p>
+</section>
+
+<!-- ============ КОЛЛЕКЦИИ ============ -->
+<section class="section collections" id="collections" aria-label="Коллекции букетов">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>01 · Коллекции</p>
+      <h2>Три настроения<br><em>одной флористики</em></h2>
+    </div>
+    <div class="coll-grid">
+      <article class="coll-card reveal">
+        <figure><img src="assets/img/coll-1.jpg" alt="Коллекция «Утренний туман» — букеты в белых и зелёных оттенках" loading="lazy" width="800" height="1060"></figure>
+        <div class="coll-body"><span class="coll-index">01</span><h3>Утренний туман</h3><p>Молочные, белые и зелёные тона. Для светлых церемоний и тихих утренних букетов.</p></div>
+      </article>
+      <article class="coll-card reveal" style="--d:.1s">
+        <figure><img src="assets/img/coll-2.jpg" alt="Коллекция «Пудровая пена» — нежно-розовые композиции" loading="lazy" width="800" height="1060"></figure>
+        <div class="coll-body"><span class="coll-index">02</span><h3>Пудровая пена</h3><p>Розовый, пудра и приглушённая сирень. Самая «женская» палитра ателье.</p></div>
+      </article>
+      <article class="coll-card reveal" style="--d:.2s">
+        <figure><img src="assets/img/coll-3.jpg" alt="Коллекция «Полевой сад» — букеты в стиле дикой флористики" loading="lazy" width="800" height="1060"></figure>
+        <div class="coll-body"><span class="coll-index">03</span><h3>Полевой сад</h3><p>Дикая флористика, травы и неправильные линии. Для тех, кто любит естественность.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ КАТАЛОГ ============ -->
+<section class="section catalog" id="catalog" aria-label="Каталог товаров">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>02 · Каталог</p>
+      <h2>Готовые букеты<br><em>и авторские композиции</em></h2>
+    </div>
+    <div class="filter-bar reveal" role="group" aria-label="Фильтр каталога">
+      <button class="filter-btn is-active" type="button" data-filter="all">Все</button>
+      <button class="filter-btn" type="button" data-filter="bouquet">Букеты</button>
+      <button class="filter-btn" type="button" data-filter="pink">Пудровые</button>
+      <button class="filter-btn" type="button" data-filter="solo">Сольные</button>
+    </div>
+    <div class="product-grid" id="productGrid">
+
+      <article class="product-card reveal" data-id="tulips" data-cat="bouquet" data-name="Утренний тюльпан" data-price="3400" data-img="assets/img/cat-tulips.jpg" data-desc="25 сезонных тюльпанов пастельной гаммы в крафт-упаковке с атласной лентой. Освежает утро и любой стол." data-size="высота ~45 см">
+        <figure class="pc-media"><img src="assets/img/cat-tulips.jpg" alt="Букет «Утренний тюльпан» — тюльпаны пастельных оттенков" loading="lazy" width="760" height="950"><button class="pc-view" type="button">Рассмотреть</button></figure>
+        <div class="pc-body"><h3>Утренний тюльпан</h3><p class="pc-cat">Букеты · 25 стеблей</p><div class="pc-foot"><span class="pc-price">3 400 ₽</span><button class="pc-add" type="button" data-add="tulips" aria-label="Добавить «Утренний тюльпан» в корзину">В корзину</button></div></div>
+      </article>
+
+      <article class="product-card reveal" data-id="peony" data-cat="pink" data-name="Облако пиона" data-price="5900" data-img="assets/img/cat-peony.jpg" data-desc="Пионы нежно-розовых оттенков с эвкалиптом. Собираем вручную каждое утро — пока бутоны не распустились раньше времени." data-size="высота ~50 см">
+        <figure class="pc-media"><img src="assets/img/cat-peony.jpg" alt="Букет «Облако пиона» — розовые пионы" loading="lazy" width="760" height="950"><button class="pc-view" type="button">Рассмотреть</button></figure>
+        <div class="pc-body"><h3>Облако пиона</h3><p class="pc-cat">Пудровые · 7 бутонов</p><div class="pc-foot"><span class="pc-price">5 900 ₽</span><button class="pc-add" type="button" data-add="peony" aria-label="Добавить «Облако пиона» в корзину">В корзину</button></div></div>
+      </article>
+
+      <article class="product-card reveal" data-id="wild" data-cat="bouquet" data-name="Полевая соната" data-price="2900" data-img="assets/img/cat-wild.jpg" data-desc="Композиция в духе дикого сада: полевые цветы, колоски и травы. Каждый экземпляр чуть отличается — и это главное." data-size="высота ~55 см">
+        <figure class="pc-media"><img src="assets/img/cat-wild.jpg" alt="Букет «Полевая соната» в стиле дикой флористики" loading="lazy" width="760" height="950"><button class="pc-view" type="button">Рассмотреть</button></figure>
+        <div class="pc-body"><h3>Полевая соната</h3><p class="pc-cat">Букеты · микс полевых</p><div class="pc-foot"><span class="pc-price">2 900 ₽</span><button class="pc-add" type="button" data-add="wild" aria-label="Добавить «Полевая соната» в корзину">В корзину</button></div></div>
+      </article>
+
+      <article class="product-card reveal" data-id="market" data-cat="bouquet" data-name="Французский маркет" data-price="4100" data-img="assets/img/cat-market.jpg" data-desc="Щедрый букет «как с ярмарки»: разные оттенки, фактуры и много зелени. Живёт на столе две недели при правильном уходе." data-size="высота ~60 см">
+        <figure class="pc-media"><img src="assets/img/cat-market.jpg" alt="Букет «Французский маркет» — щедрая композиция с зеленью" loading="lazy" width="760" height="950"><button class="pc-view" type="button">Рассмотреть</button></figure>
+        <div class="pc-body"><h3>Французский маркет</h3><p class="pc-cat">Букеты · микс сезонов</p><div class="pc-foot"><span class="pc-price">4 100 ₽</span><button class="pc-add" type="button" data-add="market" aria-label="Добавить «Французский маркет» в корзину">В корзину</button></div></div>
+      </article>
+
+    </div>
+      <article class="product-card reveal" data-id="hydrangea" data-cat="pink" data-name="Гортензия вуаль" data-price="4600" data-img="assets/img/cat-hydrangea.jpg" data-desc="Пышные шары гортензии в пудровых и зелёных тонах. Один букет — и комната выглядит как оранжерея." data-size="высота ~48 см">
+        <figure class="pc-media"><img src="assets/img/cat-hydrangea.jpg" alt="Композиция «Гортензия вуаль» — гортензии пудровых оттенков" loading="lazy" width="760" height="950"><button class="pc-view" type="button">Рассмотреть</button></figure>
+        <div class="pc-body"><h3>Гортензия вуаль</h3><p class="pc-cat">Пудровые · 3 шара</p><div class="pc-foot"><span class="pc-price">4 600 ₽</span><button class="pc-add" type="button" data-add="hydrangea" aria-label="Добавить «Гортензия вуаль» в корзину">В корзину</button></div></div>
+      </article>
+
+      <article class="product-card reveal" data-id="carnation" data-cat="pink" data-name="Гвоздичное письмо" data-price="2400" data-img="assets/img/cat-carnation.jpg" data-desc="Нежная гвоздика пудровых оттенков с хвоей и сухоцветами. Живучий букет, который стоит дольше всех." data-size="высота ~50 см">
+        <figure class="pc-media"><img src="assets/img/cat-carnation.jpg" alt="Букет «Гвоздичное письмо» — гвоздика пудровых оттенков" loading="lazy" width="760" height="950"><button class="pc-view" type="button">Рассмотреть</button></figure>
+        <div class="pc-body"><h3>Гвоздичное письмо</h3><p class="pc-cat">Пудровые · 15 стеблей</p><div class="pc-foot"><span class="pc-price">2 400 ₽</span><button class="pc-add" type="button" data-add="carnation" aria-label="Добавить «Гвоздичное письмо» в корзину">В корзину</button></div></div>
+      </article>
+
+      <article class="product-card reveal" data-id="lavender" data-cat="solo" data-name="Лавандовый дым" data-price="1900" data-img="assets/img/cat-lavender.jpg" data-desc="Сольная композиция из лаванды и сухоцветов. Дарит аромат на несколько недель — сохнет красиво." data-size="высота ~40 см">
+        <figure class="pc-media"><img src="assets/img/cat-lavender.jpg" alt="Сольная композиция «Лавандовый дым» из лаванды" loading="lazy" width="760" height="950"><button class="pc-view" type="button">Рассмотреть</button></figure>
+        <div class="pc-body"><h3>Лавандовый дым</h3><p class="pc-cat">Сольные · сухоцветы</p><div class="pc-foot"><span class="pc-price">1 900 ₽</span><button class="pc-add" type="button" data-add="lavender" aria-label="Добавить «Лавандовый дым» в корзину">В корзину</button></div></div>
+      </article>
+
+      <article class="product-card reveal" data-id="orchid" data-cat="solo" data-name="Орхидея нуар" data-price="5200" data-img="assets/img/cat-orchid.jpg" data-desc="Элегантная композиция с орхидеей в керамической вазе. Деликатный подарок, который живёт месяцами." data-size="с вазой ~45 см">
+        <figure class="pc-media"><img src="assets/img/cat-orchid.jpg" alt="Сольная композиция «Орхидея нуар» с орхидеей в вазе" loading="lazy" width="760" height="950"><button class="pc-view" type="button">Рассмотреть</button></figure>
+        <div class="pc-body"><h3>Орхидея нуар</h3><p class="pc-cat">Сольные · в вазе</p><div class="pc-foot"><span class="pc-price">5 200 ₽</span><button class="pc-add" type="button" data-add="orchid" aria-label="Добавить «Орхидея нуар» в корзину">В корзину</button></div></div>
+      </article>
+
+    <p class="catalog-note reveal">Фильтры показывают часть витрины — полный каталог ателье включает более 40 позиций.</p>
+  </div>
+</section>
+
+<!-- ============ СЕЗОННЫЕ ПРЕДЛОЖЕНИЯ ============ -->
+<section class="seasonal section" id="seasonal">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="kicker">04 · Календарь</p>
+      <h2>Сезонное — <em>потому что цветы любят точный срок</em></h2>
+      <p class="lead">Мы меняем витрины вместе с природой: весной живём tulipами-тюльпанами, летом — пионами, осенью — тёплыми ягодами и сухоцветами.</p>
+    </header>
+    <div class="season-grid">
+      <article class="season-card reveal" style="--d:.05s">
+        <figure><img src="assets/img/seas-tulips.jpg" alt="Тюльпаны — весенняя коллекция FLORE" loading="lazy" width="760" height="980"></figure>
+        <div class="season-body"><span class="season-tag">Март — май</span><h3>Весенние тюльпаны</h3><p>Сотни тюльпанов свежих срезок каждую неделю. Собираем букеты «как на полях Нидерландов».</p></div>
+      </article>
+      <article class="season-card reveal" style="--d:.12s">
+        <figure><img src="assets/img/seas-wedding.jpg" alt="Свадебная флористика — букет невесты" loading="lazy" width="760" height="980"></figure>
+        <div class="season-body"><span class="season-tag">Круглый год</span><h3>Свадебная флористика</h3><p>Букеты невест и оформление церемоний. Встреча с парой за месяц до даты — обязательный ритуал.</p></div>
+      </article>
+      <article class="season-card reveal" style="--d:.19s">
+        <figure><img src="assets/img/seas-autumn.jpg" alt="Осенняя коллекция — сухоцветы и ягоды" loading="lazy" width="760" height="980"></figure>
+        <div class="season-body"><span class="season-tag">Сентябрь — декабрь</span><h3>Тёплая осень</h3><p>Ягоды, хлопок, эвкалипт и сухоцветы. Композиции, которые сохнет неделями и пахнет уютом.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ИСТОРИЯ АТЕЛЬЕ ============ -->
+<section class="story section" id="story">
+  <div class="container story-grid">
+    <figure class="story-photo reveal"><img src="assets/img/story-florist.jpg" alt="Флорист FLORE собирает букет за мастерским столом" loading="lazy" width="820" height="1040"><span class="story-stamp" aria-hidden="true">flore</span></figure>
+    <div class="story-text reveal" style="--d:.15s">
+      <p class="kicker">05 · Ателье</p>
+      <h2>Не магазин, а <em>мастерская букета</em></h2>
+      <p>FLORE открылось в 2016 году как маленькая мастерская на два стола. Сегодня нас трое флористов и один кот Марс — но принцип не изменился: каждый букет собирается вручную, из цветов, проверенных наутро.</p>
+      <p>Мы работаем с локальными теплицами и сезонными импортерами, ведём собственный «календарь цветения» и учим гостей тому, как продлить жизнь букету — это бесплатная привычка ателье.</p>
+      <blockquote><p>«Цветы не бывают нейтральными. Или они говорят за вас, или вы выбираете их сами — мы предлагаем первое».</p><cite>— Анна Кест, основатель FLORE</cite></blockquote>
+    </div>
+  </div>
+</section>
+<section class="delivery section" id="delivery">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span class="kicker-dot"></span>Сервис</p>
+      <h2>Доставляем цветы <em>бережно и вовремя</em></h2>
+    </div>
+    <div class="delivery-grid">
+      <article class="del-card reveal" style="--d:0s"><span class="del-num">01</span><h3>В тот же день</h3><p>Закажите до 14:00 — и букет приедет в этот же вечер. По городу доставляет наш флорист, не курьерская служба.</p></article>
+      <article class="del-card reveal" style="--d:.08s"><span class="del-num">02</span><h3>Фото до отправки</h3><p>Перед выездом пришлём фото готового букета — вы точно увидите, что получат близкие.</p></article>
+      <article class="del-card reveal" style="--d:.16s"><span class="del-num">03</span><h3>Бережная дорога</h3><p>Термокофр летом, тёплая упаковка зимой. Цветы доезжают свежими даже в мороз и жару.</p></article>
+      <article class="del-card reveal" style="--d:.24s"><span class="del-num">04</span><h3>Открытка и лента</h3><p>Крафт-упаковка, атласная лента и открытка с вашими словами — входит в стоимость букета.</p></article>
+    </div>
+    <p class="delivery-note reveal">Приём заказов ежедневно 9:00–21:00. Срочная доставка по городу — от 60 минут.</p>
+  </div>
+</section>
+
+<section class="contacts section" id="contacts">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span class="kicker-dot"></span>Контакты</p>
+      <h2>Заходите в гости <em>или пишите нам</em></h2>
+    </div>
+    <div class="contacts-grid">
+      <ul class="contacts-info reveal">
+        <li class="c-row"><span class="c-label">Адрес</span><span class="c-value">Садовая ул., 12 — в самом центре, у сквера</span></li>
+        <li class="c-row"><span class="c-label">Телефон</span><a class="c-value" href="tel:+79000000003">+7 (900) 000-00-03</a></li>
+        <li class="c-row"><span class="c-label">Часы</span><span class="c-value">Ежедневно, 9:00–21:00 — без выходных</span></li>
+        <li class="c-row"><span class="c-label">Соцсети</span><span class="c-value c-muted">Telegram и VK — @flore_atelier (демо)</span></li>
+      </ul>
+      <div class="map-card reveal" style="--d:.15s" role="img" aria-label="Схематичная карта: ателье FLORE на Садовой улице">
+        <svg class="map-pin" viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="currentColor"/></svg>
+        <span class="map-label">FLORE atelier · Садовая, 12</span>
+      </div>
+    </div>
+    <div class="cta-band reveal">
+      <p class="cta-title">Не знаете, выбрать букет?</p>
+      <p class="cta-text">Расскажите о поводе и бюджете — флорист подберёт цветы и пришлёт варианты.</p>
+      <a class="btn btn-solid" href="tel:+79000000003">Позвонить флористу</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <a class="logo logo-thin" href="#top">FLORE <span>atelier</span></a>
+    <nav class="footer-nav" aria-label="Навигация в подвале">
+      <a href="#collections">Коллекции</a><a href="#catalog">Каталог</a><a href="#seasonal">Сезонное</a><a href="#story">Ателье</a><a href="#delivery">Доставка</a>
+    </nav>
+    <p class="footer-note">Демонстрационный сайт. Все названия, цены и адреса вымышлены.</p>
+  </div>
+  <div class="container footer-copy"><span>© <span id="year"></span> FLORE ATELIER — демо-проект Lsk Home PC</span></div>
+</footer>
+
+</main>
+
+<div class="modal" id="productModal" hidden>
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <button class="modal-x" type="button" data-close-modal aria-label="Закрыть">×</button>
+    <figure class="modal-media"><img id="pmImg" src="" alt=""></figure>
+    <div class="modal-info">
+      <p class="pc-cat" id="pmCat"></p>
+      <h3 id="pmTitle"></h3>
+      <p class="modal-desc" id="pmDesc"></p>
+      <div class="modal-buy">
+        <div class="qty" role="group" aria-label="Количество">
+          <button type="button" data-step="-1" aria-label="Меньше">−</button>
+          <output id="pmQty" aria-live="polite">1</output>
+          <button type="button" data-step="1" aria-label="Больше">+</button>
+        </div>
+        <p class="modal-sum"><span id="pmSum"></span>&nbsp;₽</p>
+      </div>
+      <button class="btn btn-solid modal-add" id="pmAdd" type="button">Добавить в корзину</button>
+    </div>
+  </div>
+</div>
+
+<div class="drawer-wrap" id="cartDrawer" hidden>
+  <div class="drawer-backdrop" data-close-cart></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <header class="drawer-head">
+      <h3 id="cartTitle">Корзина</h3>
+      <button class="modal-x" type="button" data-close-cart aria-label="Закрыть корзину">×</button>
+    </header>
+
+    <div class="drawer-step" data-step-view="cart">
+      <ul class="cart-list" id="cartList"></ul>
+      <p class="cart-empty" id="cartEmpty">Корзина пуста — добавьте букеты из каталога.</p>
+      <div class="cart-foot">
+        <p class="cart-sum-line">Итого: <b id="cartSum">0 ₽</b></p>
+        <button class="btn btn-solid" id="toCheckout" type="button">Оформить заказ</button>
+      </div>
+    </div>
+
+    <form class="drawer-step checkout-form" data-step-view="form" id="checkoutForm" hidden novalidate>
+      <label class="f-field"><span>Ваше имя *</span><input type="text" name="name" autocomplete="name" required></label>
+      <label class="f-field"><span>Телефон *</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+      <label class="f-field"><span>Дата доставки</span><input type="date" name="date"></label>
+      <label class="f-field"><span>Адрес</span><input type="text" name="address" autocomplete="street-address" placeholder="улица, дом, квартира"></label>
+      <label class="f-field"><span>Комментарий флористу</span><textarea name="comment" rows="3" placeholder="Повод, пожелания по цвету, открытка с текстом…"></textarea></label>
+      <p class="form-err" id="formErr" hidden></p>
+      <button class="btn btn-solid" type="submit">Подтвердить заказ</button>
+      <button class="btn btn-ghost back-to-cart" type="button" data-back-cart>← Вернуться в корзину</button>
+    </form>
+
+    <div class="drawer-step order-done" data-step-view="done" hidden>
+      <svg class="done-check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none"/><path fill="none" d="M14 27l8 8 16-18"/></svg>
+      <h3>Заказ принят!</h3>
+      <p>Флорист перезвонит в течение 15 минут, чтобы подтвердить букет и время доставки.</p>
+      <p class="done-note">Это демонстрационный сайт — заказ никуда не отправляется.</p>
+      <button class="btn btn-solid" type="button" data-close-cart>Отлично</button>
+    </div>
+  </aside>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
