@@ -58,6 +58,11 @@
   }
 
   /* ---------- плавный уход при переходе на другую страницу ---------- */
+  var leaveTimer = null;
+  function cancelLeave() {
+    if (leaveTimer) { clearTimeout(leaveTimer); leaveTimer = null; }
+    document.body.classList.remove('page-leave');
+  }
   document.querySelectorAll('a[href$=".html"], a[href^="#"]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       var href = a.getAttribute('href');
@@ -65,8 +70,31 @@
           href.startsWith('mailto:') || e.metaKey || e.ctrlKey) return;
       // для якорей на той же странице — не затемняем
       if (href.charAt(0) === '#') return;
+      // средняя/правая кнопка мыши, «открыть в новой вкладке» — страницу не трогаем
+      if (typeof e.button === 'number' && e.button !== 0) return;
+      var target = a.getAttribute('target');
+      if (target && target.toLowerCase() !== '_self') return; // ссылка ведёт в новую вкладку/окно
       document.body.classList.add('page-leave');
+      // страховка: если переход так и не случился (отмена, очень долгая загрузка) —
+      // через 2.5 с контент возвращается, страница остаётся читаемой
+      clearTimeout(leaveTimer);
+      leaveTimer = setTimeout(cancelLeave, 2500);
     });
+  });
+
+  /* ---------- возврат «назад»: браузер восстанавливает страницу из кэша (bfcache)
+     вместе с классом .page-leave — без этого фикса экран остаётся пустым.
+     Снимаем затемнение при каждом восстановлении из истории. ---------- */
+  window.addEventListener('pageshow', function (e) {
+    if (!e.persisted) return; // обычная загрузка страницы — DOM свежий, чистить нечего
+    cancelLeave();
+  });
+  // запасной вариант для браузеров, где при возврате не приходит pageshow с persisted
+  window.addEventListener('popstate', cancelLeave);
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && document.body.classList.contains('page-leave')) {
+      setTimeout(cancelLeave, 50); // страница снова на переднем плане — показываем контент
+    }
   });
 
   /* ---------- галерея с фильтрами и лайтбоксом ---------- */
