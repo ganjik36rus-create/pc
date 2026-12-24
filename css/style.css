@@ -127,8 +127,8 @@ html.season-on .ny-scene-layer{display:block}
   .burger{display:block}
   .bar-phone{display:none}
   .nav{
-    position:fixed;top:72px;left:0;right:0;
-    background:rgba(23,25,27,.97);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+    position:fixed;top:72px;left:0;right:0;z-index:60;
+    background:#171A1C;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
     flex-direction:column;padding:.9rem 1.25rem 1.4rem;
     border-bottom:1px solid var(--line-strong);
     transform:translateY(-130%);transition:transform .3s var(--ease);

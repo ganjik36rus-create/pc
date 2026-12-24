@@ -19,14 +19,15 @@ html.season-on .season-wash{
     linear-gradient(180deg, transparent 70%, rgba(217,130,50,.022) 100%);
 }
 
-/* ---- canvas снега: под контентом, сквозь него не кликается ---- */
+/* ---- canvas снега: под контентом, сквозь него не кликается ----
+   z-index:-1 — снег уходит за пределы контента (как .page-fx), поэтому
+   шапке/main/footer больше НЕ нужен z-index-оверхайд. Старый вариант
+   (z-index:0 + подъём main до z1) ломал меню: шапка теряла z-index:50 и
+   sticky, бургер-меню рисовалось под hero («сливается с текстом»). */
 .snow-canvas{
-  position:fixed;inset:0;z-index:0;pointer-events:none;
+  position:fixed;inset:0;z-index:-1;pointer-events:none;
   display:block!important;
 }
-html.season-on .header,
-html.season-on main,
-html.season-on .footer{position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){
   html.season-on .snow-canvas{display:none!important}
 }
